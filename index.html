@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ibrahim Alezi portfolio</title>
+<meta name="claude:search" content="A bilingual English and Arabic personal portfolio website for an industrial engineer, with a language switch. It shows a CO-OP placement at a steel plant, a traffic forecasting graduation project, skills, certificates and contact details. Clean white page with an illustrated rolling mill, large figures and a yellow highlight, like a CV or resume site.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101418);--ink:light-dark(#101418,#eef1f4);--sl:light-dark(#56616b,#9ba7b2);--ln:light-dark(#e2e6ea,#262d35);--soft:light-dark(#f4f6f8,#171c22);--y:#ffd84a;--dk:#101418}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+html[lang=ar] body{font-family:"IBM Plex Sans Arabic",Manrope,system-ui,sans-serif;line-height:1.75}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800}h2{font-size:clamp(30px,4.4vw,46px)}h3{font-size:20px;font-weight:700}
+p{margin:0}a{color:inherit}img{max-width:100%}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+.lead{color:var(--sl);max-width:62ch;margin-top:14px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--ink);background:none;color:inherit;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg)}.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #e0a800;outline-offset:3px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.brand{font-weight:800;font-size:18px;text-decoration:none;white-space:nowrap}.brand b{color:#e0a800}
+.links{display:flex;gap:4px;flex:1}.links a{flex:none;text-decoration:none;color:var(--sl);font-weight:600;padding:10px 10px;border-radius:8px}.links a:hover{color:var(--ink);background:var(--soft)}
+#lang{min-height:44px;padding:0 16px;font-size:15px}
+@media(max-width:700px){nav .wrap{flex-wrap:wrap;gap:0 12px;padding-block:8px}.links{order:3;flex-basis:100%;margin-inline:-10px}.brand{flex:1}}
+</style>
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Ibrahim Alezi<b>.</b></a>
+    <div class="links scroll">
+      <a href="#experience"><span class="en">Experience</span><span class="ar">الخبرة</span></a>
+      <a href="#project"><span class="en">Project</span><span class="ar">المشروع</span></a>
+      <a href="#skills"><span class="en">Skills</span><span class="ar">المهارات</span></a>
+      <a href="#certs"><span class="en">Certificates</span><span class="ar">الشهادات</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="ar">تواصل</span></a>
+    </div>
+    <button class="btn" id="lang" type="button" aria-label="Switch language"><span class="en">العربية</span><span class="ar">English</span></button>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,56px);align-items:center}
+.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.av{width:88px;height:88px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--y);color:var(--dk);font-weight:800;font-size:30px;overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover}
+.role{font-weight:700;font-size:17px}.where{color:var(--sl);font-size:15px}
+.hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}
+.hero .lead{font-size:17px}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.contact-line{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px;color:var(--sl);font-size:15px}.contact-line a{text-decoration:none}.contact-line a:hover{color:var(--ink);text-decoration:underline}
+.mill{background:#161b21;border-radius:20px;padding:10px;color:#eef1f4}
+.mill svg{display:block;width:100%;height:auto;direction:ltr}
+.mill figcaption{font-size:14px;color:#9ba7b2;padding:4px 10px 6px}
+@keyframes roll{0%{transform:translateX(-150px)}100%{transform:translateX(0)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.billet{animation:roll 3.6s linear infinite}
+.rl{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}.rl.b{animation-direction:reverse}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="who">
+        <div class="av" id="av" aria-label="Ibrahim Alezi">IA</div>
+        <div>
+          <div class="role"><span class="en">Industrial Engineer</span><span class="ar">مهندس صناعي</span></div>
+          <div class="where"><span class="en">Jazan University · Saudi Arabia</span><span class="ar">جامعة جازان · المملكة العربية السعودية</span></div>
+        </div>
+      </div>
+      <h1><span class="en">Ibrahim Ali Alezi</span><span class="ar">إبراهيم علي العيزي</span></h1>
+      <p class="lead en">Industrial Engineering graduate with hands-on experience in heavy steel manufacturing operations. Skilled in process improvement, quality control (QA/QC), HSE risk management and inventory tracking, with practical exposure to SAP ERP and automated production systems. Certified Lean Six Sigma Green Belt, proficient in SAP and Excel.</p>
+      <p class="lead ar">خريج هندسة صناعية بخبرة عملية في تشغيل مصانع الحديد الثقيلة. أعمل على تحسين العمليات، وضبط الجودة (QA/QC)، وإدارة مخاطر السلامة والصحة والبيئة، وتتبّع المخزون، مع خبرة تطبيقية في SAP ERP وأنظمة الإنتاج الآلية. حاصل على الحزام الأخضر في لين سيكس سيجما، ومتمكن من SAP وExcel.</p>
+      <div class="acts">
+        <a class="btn pri" href="https://www.linkedin.com/in/ibrahimalezi" target="_blank" rel="noopener">LinkedIn</a>
+        <button class="btn" type="button" id="copy1" data-copy><span class="en">Copy email</span><span class="ar">نسخ الإيميل</span></button>
+        <a class="btn" href="#project"><span class="en">See MASAR</span><span class="ar">شاهد مسار</span></a>
+      </div>
+      <div class="contact-line">
+        <a href="mailto:alezi.ibra@gmail.com">alezi.ibra@gmail.com</a>
+        <a href="tel:+966535499201" dir="ltr">+966 53 549 9201</a>
+        <a href="https://wa.me/966535499201" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+
+    <figure class="mill" style="margin:0">
+      <svg viewBox="0 0 560 380" role="img" aria-label="Rolling mill: a glowing billet leaves the reheating furnace, passes through roll stands and comes out as rebar">
+        <defs>
+          <linearGradient id="hot" x1="0" x2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
+          <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a2b"/><stop offset="1" stop-color="#ffd84a"/></linearGradient>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7884"/><stop offset="1" stop-color="#3b454f"/></linearGradient>
+          <clipPath id="track"><rect x="150" y="0" width="410" height="380"/></clipPath>
+        </defs>
+        <rect x="0" y="0" width="560" height="380" rx="14" fill="#161b21"/>
+        <rect x="0" y="40" width="560" height="200" fill="#1c232a"/>
+        <g fill="#232b33"><rect x="40" y="40" width="10" height="200"/><rect x="250" y="40" width="10" height="200"/><rect x="460" y="40" width="10" height="200"/></g>
+        <rect x="0" y="300" width="560" height="80" fill="#12161b"/>
+        <rect x="0" y="298" width="560" height="4" fill="#2b343d"/>
+        <!-- furnace -->
+        <rect x="72" y="70" width="26" height="70" fill="#2f3840"/>
+        <rect x="20" y="130" width="138" height="168" rx="6" fill="url(#steel)"/>
+        <rect x="20" y="130" width="138" height="12" rx="4" fill="#7d8a96"/>
+        <rect x="120" y="248" width="38" height="42" rx="4" fill="url(#glow)"/>
+        <rect x="34" y="160" width="70" height="8" rx="4" fill="#2b333b"/><rect x="34" y="178" width="70" height="8" rx="4" fill="#2b333b"/>
+        <text x="89" y="122" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="en">Reheating furnace</text>
+        <text x="89" y="122" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="ar">فرن إعادة التسخين</text>
+        <!-- roller table -->
+        <g fill="#4a5560"><circle cx="170" cy="294" r="5"/><circle cx="200" cy="294" r="5"/><circle cx="230" cy="294" r="5"/><circle cx="300" cy="294" r="5"/><circle cx="380" cy="294" r="5"/><circle cx="460" cy="294" r="5"/><circle cx="490" cy="294" r="5"/><circle cx="520" cy="294" r="5"/></g>
+        <!-- moving steel -->
+        <g clip-path="url(#track)">
+          <g class="billet">
+            <rect x="160" y="276" width="92" height="14" rx="2" fill="url(#hot)"/>
+            <rect x="252" y="279" width="80" height="9" rx="2" fill="#ff7a2b"/>
+            <rect x="332" y="281" width="80" height="6" rx="2" fill="#ff8f3a"/>
+            <rect x="412" y="282" width="300" height="4" rx="2" fill="#ffa64d"/>
+            <rect x="10" y="276" width="92" height="14" rx="2" fill="url(#hot)"/>
+          </g>
+        </g>
+        <!-- roll stands -->
+        <g>
+          <rect x="268" y="214" width="44" height="86" rx="4" fill="url(#steel)"/>
+          <circle class="rl" cx="290" cy="262" r="15" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="6 5"/>
+          <circle class="rl b" cx="290" cy="304" r="13" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="6 5"/>
+          <rect x="348" y="222" width="40" height="78" rx="4" fill="url(#steel)"/>
+          <circle class="rl" cx="368" cy="266" r="13" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="5 5"/>
+          <circle class="rl b" cx="368" cy="302" r="11" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="5 5"/>
+          <rect x="426" y="230" width="36" height="70" rx="4" fill="url(#steel)"/>
+          <circle class="rl" cx="444" cy="270" r="11" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="4 4"/>
+          <circle class="rl b" cx="444" cy="300" r="9" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="4 4"/>
+        </g>
+        <text x="365" y="204" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="en">Roll stands</text>
+        <text x="365" y="204" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="ar">وحدات الدرفلة</text>
+        <text x="205" y="268" fill="#ffd84a" font-size="13" font-weight="700" text-anchor="middle" class="en">Billet</text>
+        <text x="205" y="268" fill="#ffd84a" font-size="13" font-weight="700" text-anchor="middle" class="ar">البليت</text>
+        <!-- rebar bundle -->
+        <g stroke="#9ba7b2" stroke-width="5" stroke-linecap="round"><line x1="430" y1="340" x2="545" y2="340"/><line x1="430" y1="350" x2="545" y2="350"/><line x1="430" y1="360" x2="545" y2="360"/></g>
+        <g stroke="#56616b" stroke-width="1.5"><path d="M440 337v6M455 337v6M470 337v6M485 337v6M500 337v6M515 337v6M530 337v6M440 347v6M455 347v6M470 347v6M485 347v6M500 347v6M515 347v6M530 347v6M440 357v6M455 357v6M470 357v6M485 357v6M500 357v6M515 357v6M530 357v6"/></g>
+        <text x="420" y="355" fill="#eef1f4" font-size="13" font-weight="700" text-anchor="end" class="en">D10 · D14 rebar, WR11 wire rod</text>
+        <text x="420" y="355" fill="#eef1f4" font-size="13" font-weight="700" text-anchor="end" class="ar">حديد تسليح D10 · D14 وسلك WR11</text>
+        <!-- figures tag -->
+        <rect x="318" y="62" width="222" height="96" rx="12" fill="#ffd84a"/>
+        <text x="334" y="96" fill="#101418" font-size="26" font-weight="800" class="en">72 s cycle</text>
+        <text x="524" y="96" fill="#101418" font-size="24" font-weight="800" text-anchor="end" class="ar">دورة 72 ثانية</text>
+        <text x="334" y="120" fill="#101418" font-size="13" font-weight="600" class="en">billet-to-bar · 5 s gap</text>
+        <text x="524" y="120" fill="#101418" font-size="13" font-weight="600" text-anchor="end" class="ar">من البليت للقضيب · فجوة 5 ث</text>
+        <text x="334" y="142" fill="#101418" font-size="13" font-weight="600" class="en">toward ~75 T/H target</text>
+        <text x="524" y="142" fill="#101418" font-size="13" font-weight="600" text-anchor="end" class="ar">نحو هدف ~75 طن/ساعة</text>
+      </svg>
+      <figcaption><span class="en">Rolling mill line I studied at Solb Steel, Jazan Industrial City</span><span class="ar">خط الدرفلة اللي درسته في سُلب ستيل، مدينة جازان الصناعية</span></figcaption>
+    </figure>
+  </div>
+</header>
+
+<style>
+.figs{border-block:1px solid var(--ln);padding-block:clamp(24px,3vw,40px)}
+.figs .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.fig strong{display:block;font-size:clamp(30px,3.6vw,44px);font-weight:800;line-height:1.05;font-variant-numeric:tabular-nums}
+.fig span{display:block;color:var(--sl);font-size:15px;margin-top:6px}
+.fig.key{background:var(--y);color:var(--dk);border-radius:16px;padding:18px 20px}.fig.key span{color:#3b454f}
+.fig:not(.key){padding:18px 4px}
+@media(max-width:820px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band figs" aria-label="Key figures">
+  <div class="wrap">
+    <div class="fig key"><strong dir="ltr">11,400+ t</strong><span class="en">steel billet production data analysed</span><span class="ar">بيانات إنتاج حلّلتها لكتل البليت</span></div>
+    <div class="fig"><strong dir="ltr">2,140 min</strong><span class="en">downtime and delays categorised by root cause</span><span class="ar">توقفات وتأخيرات صنّفتها حسب السبب الجذري</span></div>
+    <div class="fig"><strong dir="ltr">−43%</strong><span class="en">forecast error (MAE) in my graduation project</span><span class="ar">خطأ التنبؤ (MAE) في مشروع التخرج</span></div>
+    <div class="fig"><strong dir="ltr">1,775</strong><span class="en">road nodes simulated in the MASAR platform</span><span class="ar">عقدة طرق في محاكاة منصة مسار</span></div>
+  </div>
+</section>
+
+<style>
+.xp-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px 24px;margin-top:28px;padding-bottom:20px;border-bottom:2px solid var(--ink)}
+.xp-head h3{font-size:clamp(24px,3vw,30px);font-weight:800}
+.xp-head .meta{text-align:end;color:var(--sl);font-size:15px}.xp-head .meta b{color:var(--ink);display:block;font-size:17px}
+.steps{display:flex;gap:0;margin:28px 0 8px;padding-bottom:6px}
+.step{flex:1 0 120px;position:relative;padding-top:28px;padding-inline-end:12px;font-weight:700;font-size:15px}
+.step::before{content:"";position:absolute;top:8px;inset-inline:0;height:4px;background:var(--ln)}
+.step::after{content:"";position:absolute;top:0;inset-inline-start:0;width:20px;height:20px;border-radius:50%;background:var(--y);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ink)}
+.steps-label{color:var(--sl);font-size:15px;margin-top:30px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.res article{background:var(--soft);border-radius:16px;padding:22px}
+.res strong{display:block;font-size:30px;font-weight:800;line-height:1.1;margin-bottom:10px}
+.res p{color:var(--sl);font-size:15.5px}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.cats span{font-size:13px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:3px 10px}
+</style>
+<section class="band" id="experience">
+  <div class="wrap">
+    <h2><span class="en">Experience on a working steel plant floor</span><span class="ar">خبرة من أرض مصنع حديد شغّال</span></h2>
+    <div class="xp-head">
+      <div>
+        <h3>Solb Steel Company<span class="ar"> · شركة سُلب ستيل</span></h3>
+        <div style="color:var(--sl);margin-top:6px"><span class="en">CO-OP Industrial Engineering Trainee</span><span class="ar">متدرب هندسة صناعية (تدريب تعاوني)</span></div>
+      </div>
+      <div class="meta"><b dir="ltr">06/2026 – 08/2026</b><span class="en">Jazan Industrial City · 8 weeks</span><span class="ar">مدينة جازان الصناعية · 8 أسابيع</span></div>
+    </div>
+    <p class="steps-label"><span class="en">An intensive rotation across 6 integrated operations</span><span class="ar">تدريب مكثف متنقل بين 6 أقسام تشغيلية مترابطة</span></p>
+    <div class="steps scroll" id="steps"></div>
+    <div class="res" id="res"></div>
+  </div>
+</section>
+
+<style>
+.proj{background:var(--dk);color:#eef1f4}
+.proj .lead{color:#b4bec7}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);margin-top:32px}
+.tag{display:inline-block;background:var(--y);color:var(--dk);font-weight:700;font-size:14px;border-radius:999px;padding:4px 12px;margin-bottom:16px}
+.proj ul{margin:22px 0 0;padding-inline-start:20px;color:#cfd6dc}.proj li{margin-bottom:10px}
+.proj li b{color:#fff}
+.bars{background:#1a2027;border-radius:18px;padding:24px}
+.bars h3{font-size:18px}.bars .sub{color:#9ba7b2;font-size:14px;margin:6px 0 20px}
+.bar{margin-bottom:18px}.bar .lb{display:flex;justify-content:space-between;font-size:15px;font-weight:600;margin-bottom:6px}
+.bar .tr{height:16px;background:#262d35;border-radius:999px;overflow:hidden}.bar .tr i{display:block;height:100%;border-radius:999px;background:#6b7884}
+.bar.m .tr i{background:var(--y)}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:24px}
+.mods div{border-top:3px solid var(--y);padding-top:10px;font-size:14px;color:#b4bec7}.mods b{display:block;color:#fff;font-size:15px}
+.proj .btn{border-color:#eef1f4}.proj .btn.pri{background:var(--y);color:var(--dk);border-color:var(--y)}
+.team{margin-top:28px;color:#9ba7b2;font-size:15px}
+@media(max-width:900px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.mods{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band proj" id="project">
+  <div class="wrap">
+    <span class="tag"><span class="en">Graduation project · 2026</span><span class="ar">مشروع التخرج · 2026</span></span>
+    <h2><span class="en">MASAR: forecasting traffic hour by hour, then simulating Jazan's roads</span><span class="ar">مسار: توقّع حركة المرور ساعة بساعة، ومحاكاة طرق جازان</span></h2>
+    <p class="lead en">Jazan University, Industrial Engineering Department. Supervised by Dr. Alaa Masrahi.</p>
+    <p class="lead ar">جامعة جازان، قسم الهندسة الصناعية. بإشراف د. علاء مصرحي.</p>
+    <div class="pgrid">
+      <div>
+        <ul class="en">
+          <li>Analysed <b>48,187 hourly traffic records</b> from an open dataset (I-94, Minnesota) with weather and holiday variables, using descriptive statistics, correlation analysis and multiple linear regression with diagnostic testing.</li>
+          <li>Built a seasonal <b dir="ltr">SARIMA(1,0,0)(1,1,0)[24]</b> model, validated with a chronological 80/20 split and rolling one-step-ahead forecasts.</li>
+          <li>Developed <b>MASAR</b>, an interactive web platform simulating Jazan's road network: <b>1,775 nodes</b> and <b>3,411 directed segments</b>.</li>
+        </ul>
+        <ul class="ar">
+          <li>حلّلت <b>48,187 سجلًا مروريًا ساعيًا</b> من بيانات مفتوحة (طريق I-94، مينيسوتا) مع متغيرات الطقس والإجازات، باستخدام الإحصاء الوصفي وتحليل الارتباط والانحدار الخطي المتعدد مع اختبارات التشخيص.</li>
+          <li>بنيت نموذج <b dir="ltr">SARIMA(1,0,0)(1,1,0)[24]</b> موسميًا، وتحققت منه بتقسيم زمني 80/20 وتنبؤات متدحرجة خطوة بخطوة.</li>
+          <li>طوّرت <b>مسار</b>، منصة ويب تفاعلية تحاكي شبكة طرق جازان: <b>1,775 عقدة</b> و<b>3,411 مقطعًا اتجاهيًا</b>.</li>
+        </ul>
+        <div class="mods">
+          <div><b><span class="en">Operations room</span><span class="ar">غرفة العمليات</span></b><span class="en">live network view</span><span class="ar">متابعة حيّة للشبكة</span></div>
+          <div><b><span class="en">Scenario lab</span><span class="ar">مختبر السيناريوهات</span></b><span class="en">incidents, closures, rain</span><span class="ar">حوادث، إغلاقات، أمطار</span></div>
+          <div><b><span class="en">Analytics lab</span><span class="ar">المختبر التحليلي</span></b><span class="en">upload data, see forecasts</span><span class="ar">ارفع البيانات وشوف التنبؤ</span></div>
+        </div>
+        <div class="acts">
+          <a class="btn pri" href="https://ibra5354.github.io/masar/" target="_blank" rel="noopener"><span class="en">Project page</span><span class="ar">صفحة المشروع</span></a>
+          <a class="btn" href="https://masar-operations-lab.goatfrenkie.chatgpt.site" target="_blank" rel="noopener"><span class="en">Open the platform</span><span class="ar">افتح المنصة</span></a>
+        </div>
+        <p class="team"><span class="en">Team: Abdullah Tawhari · Ibrahim Alezi · Naif Suhluli</span><span class="ar">الفريق: عبدالله طوهري · إبراهيم العيزي · نايف سهلولي</span></p>
+      </div>
+      <div class="bars">
+        <h3><span class="en">SARIMA cut forecast error roughly in half</span><span class="ar">نموذج SARIMA قلّل خطأ التنبؤ للنصف تقريبًا</span></h3>
+        <p class="sub"><span class="en">Error relative to a seasonal-naive benchmark (benchmark = 100)</span><span class="ar">الخطأ مقارنة بنموذج مرجعي موسمي بسيط (المرجع = 100)</span></p>
+        <div id="bars"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:28px}
+.sk h3{margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--soft);border:1px solid var(--ln);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
+.chips.t span:nth-child(-n+3){background:var(--y);color:var(--dk);border-color:var(--y)}
+@media(max-width:760px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="skills" style="background:var(--soft)">
+  <div class="wrap">
+    <h2><span class="en">Skills I've used on real work</span><span class="ar">مهارات استخدمتها في شغل حقيقي</span></h2>
+    <div class="sk">
+      <div><h3><span class="en">Technical</span><span class="ar">تقنية</span></h3><div class="chips t" id="tech"></div></div>
+      <div><h3><span class="en">Soft skills</span><span class="ar">شخصية</span></h3><div class="chips" id="soft"></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cg{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:28px}
+.cert{display:grid;grid-template-columns:84px minmax(0,1fr);gap:16px;padding-block:16px;border-bottom:1px solid var(--ln)}
+.cert time{font-weight:800;font-size:15px}.cert b{display:block;font-size:17px}.cert span{color:var(--sl);font-size:15px}
+.edu{border:2px solid var(--ink);border-radius:18px;padding:24px}
+.edu .big{font-size:24px;font-weight:800;line-height:1.2;margin:8px 0 6px}
+.edu small{display:block;color:var(--sl);font-size:15px}
+.langs{display:flex;gap:10px;margin-top:18px}.langs span{background:var(--y);color:var(--dk);font-weight:700;border-radius:999px;padding:6px 16px}
+@media(max-width:820px){.cg{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="certs">
+  <div class="wrap">
+    <h2><span class="en">Certificates and education</span><span class="ar">الشهادات والتعليم</span></h2>
+    <div class="cg">
+      <div id="certlist"></div>
+      <div>
+        <div class="edu">
+          <small><span class="en">Education</span><span class="ar">التعليم</span></small>
+          <div class="big"><span class="en">B.Sc. in Industrial Engineering</span><span class="ar">بكالوريوس الهندسة الصناعية</span></div>
+          <small><span class="en">Jazan University · </span><span class="ar">جامعة جازان · </span><span dir="ltr">01/2027</span></small>
+          <small style="margin-top:22px"><span class="en">Languages</span><span class="ar">اللغات</span></small>
+          <div class="langs"><span><span class="en">Arabic</span><span class="ar">العربية</span></span><span><span class="en">English</span><span class="ar">الإنجليزية</span></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cta{background:var(--y);color:var(--dk)}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.cta .lead{color:#3b454f}
+.mail{display:block;font-size:clamp(22px,3.6vw,40px);font-weight:800;margin-top:22px;text-decoration:none;overflow-wrap:anywhere}
+.cta .btn{border-color:var(--dk);color:var(--dk)}.cta .btn.pri{background:var(--dk);color:var(--y)}
+.cta .contact-line{color:#3b454f}
+footer{padding:24px max(5vw,16px);color:var(--sl);font-size:14px}
+@media(max-width:760px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band cta" id="contact">
+  <div class="wrap">
+    <div>
+      <h2><span class="en">Let's talk</span><span class="ar">خلّنا نتكلم</span></h2>
+      <p class="lead en">Open to industrial engineering, operations, quality and supply chain roles across Saudi Arabia.</p>
+      <p class="lead ar">مهتم بفرص الهندسة الصناعية والعمليات والجودة وسلاسل الإمداد في المملكة.</p>
+      <a class="mail" href="mailto:alezi.ibra@gmail.com">alezi.ibra@gmail.com</a>
+      <div class="contact-line"><span dir="ltr">+966 53 549 9201</span><span>linkedin.com/in/ibrahimalezi</span></div>
+    </div>
+    <div class="acts">
+      <button class="btn pri" type="button" id="copy2" data-copy><span class="en">Copy email</span><span class="ar">نسخ الإيميل</span></button>
+      <a class="btn" href="https://www.linkedin.com/in/ibrahimalezi" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://wa.me/966535499201" target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </div>
+</section>
+<footer><div class="wrap">© 2027 Ibrahim Alezi · <span class="en">Industrial Engineering</span><span class="ar">الهندسة الصناعية</span></div></footer>
+
+<script>
+{
+const T=(en,ar)=>`<span class="en">${en}</span><span class="ar">${ar}</span>`;
+const steps=[["Steelmaking","صناعة الصلب"],["Rolling Mill","الدرفلة"],["QA/QC","ضبط الجودة"],["HSE","السلامة والصحة والبيئة"],["Supply Chain","سلاسل الإمداد"],["Procurement","المشتريات"]];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step">${T(...s)}</div>`).join('');
+const res=[
+ ["11,400+ tons","Analysed production data for steel billets across D10, D14 rebar and WR11 wire rod lines to evaluate plant yield and availability.","حلّلت بيانات إنتاج كتل البليت على خطوط حديد التسليح D10 وD14 وسلك WR11 لتقييم مؤشرات المردود والجاهزية."],
+ ["2,140 min","Evaluated about 35.7 hours of downtime and delays and categorised root causes to find where downtime can be cut.","قيّمت قرابة 35.7 ساعة من التوقفات والتأخيرات، وصنّفت أسبابها الجذرية لتحديد فرص تقليل التوقف.",[["Mechanical","ميكانيكي"],["Electrical","كهربائي"],["Quality","جودة"],["Disruption","تعطّل"]]],
+ ["72 s","Assessed the rolling mill billet-to-bar cycle (5 s gap time) and line-speed constraints to support throughput toward a ~75 T/H target.","قيّمت زمن دورة الدرفلة من البليت إلى القضيب (فجوة 5 ثوانٍ) وقيود سرعة الخط لدعم رفع الإنتاجية نحو هدف ~75 طن/ساعة."],
+ ["100%","Ran QA/QC lab inspections with Optical Emission Spectrometry and tensile/bend testing on every tested heat against SASO ASTM A615.","نفّذت فحوصات مختبر الجودة بمطياف الانبعاث الضوئي (OES) واختبارات الشد والثني على كل الصبّات المختبرة وفق SASO ASTM A615."],
+ ["SAP MII","Tracked supply chain and warehouse workflows: daily dispatch quantities, weighbridge tare/gross data and delivery notes.","تابعت سير عمل سلاسل الإمداد والمستودعات: كميات الشحن اليومية، وبيانات الميزان (الفارغ/الإجمالي)، وإشعارات التسليم."]
+];
+document.getElementById('res').innerHTML=res.map(([n,en,ar,c])=>`<article><strong dir="ltr">${n}</strong><p>${T(en,ar)}</p>${c?`<div class="cats">${c.map(x=>`<span>${T(...x)}</span>`).join('')}</div>`:''}</article>`).join('');
+const bars=[["Seasonal-naive benchmark","النموذج المرجعي",100,""],["SARIMA · MAE","SARIMA · MAE",57,"m"],["SARIMA · RMSE","SARIMA · RMSE",49,"m"]];
+document.getElementById('bars').innerHTML=bars.map(([en,ar,v,c])=>`<div class="bar ${c}"><div class="lb">${T(en,ar)}<span dir="ltr">${v}${c?` (−${100-v}%)`:''}</span></div><div class="tr"><i style="width:${v}%"></i></div></div>`).join('');
+const tech=[["Lean Six Sigma","لين سيكس سيجما"],["SAP","SAP"],["Excel","Excel"],["Process Optimization","تحسين العمليات"],["Production Planning","تخطيط الإنتاج"],["Inventory Management","إدارة المخزون"],["Supply Chain","سلاسل الإمداد"],["Data Analysis","تحليل البيانات"],["Industrial Safety","السلامة الصناعية"]];
+const soft=[["Analytical Problem Solving","حل المشكلات بالتحليل"],["Cross-Functional Communication","التواصل بين الأقسام"],["Data-Driven Decision Making","اتخاذ القرار بالبيانات"],["Project Planning & Task Prioritization","تخطيط المشاريع وترتيب الأولويات"],["Adaptability & Process Ownership","المرونة وتحمّل مسؤولية العمليات"]];
+document.getElementById('tech').innerHTML=tech.map(s=>`<span>${T(...s)}</span>`).join('');
+document.getElementById('soft').innerHTML=soft.map(s=>`<span>${T(...s)}</span>`).join('');
+const certs=[["Oct 2026","أكتوبر 2026","SAP Professional Fundamentals","SAP via Coursera","SAP عبر Coursera"],["Sep 2026","سبتمبر 2026","Six Sigma Green Belt Specialization","Kennesaw State University","جامعة كينيسو الحكومية"],["Sep 2026","سبتمبر 2026","Microsoft Excel Professional Certificate","Microsoft","Microsoft"],["Sep 2026","سبتمبر 2026","TQM Excellence: Lean Six Sigma & Quality Systems","EDUCBA","EDUCBA"],["May 2025","مايو 2025","Business Continuity","Project Management Institute","معهد إدارة المشاريع PMI"]];
+document.getElementById('certlist').innerHTML=certs.map(([de,da,n,ie,ia])=>`<div class="cert"><time>${T(de,da)}</time><div><b dir="ltr" style="text-align:start">${n}</b><span>${T(ie,ia)}</span></div></div>`).join('');
+
+const root=document.documentElement;
+const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}};
+let saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+if(saved==='ar')setLang('ar');
+document.getElementById('lang').addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+  const old=b.innerHTML;
+  try{await navigator.clipboard.writeText('alezi.ibra@gmail.com');b.innerHTML=T('Copied','تم النسخ')}catch(e){b.innerHTML=T('alezi.ibra@gmail.com','alezi.ibra@gmail.com')}
+  setTimeout(()=>b.innerHTML=old,1800);
+}));
+}
+</script>
+</body>
+</html>
