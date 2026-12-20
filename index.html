@@ -144,7 +144,7 @@ html[data-theme=dark] .psub{color:var(--y)}@media(prefers-color-scheme:dark){htm
 .track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:16px;scrollbar-width:none}.track::-webkit-scrollbar{display:none}
 .slide{flex:0 0 100%;scroll-snap-align:start;margin:0}
 .frame{aspect-ratio:16/10;display:grid;place-items:center;background:#0d1115;border-radius:16px;overflow:hidden}
-.frame img,.frame video{width:100%;height:100%;object-fit:contain;display:block}
+.frame{position:relative}.frame img,.frame video{width:100%;height:100%;object-fit:contain;display:block}.frame video{position:absolute;inset:0;background:#0d1115}
 .slide figcaption{color:var(--sl);font-size:14px;margin-top:10px;min-height:2.6em}
 .cnav{display:flex;align-items:center;gap:10px;margin-top:4px}
 .cnav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--ln);background:var(--card);cursor:pointer;font-size:20px;display:grid;place-items:center}
@@ -160,7 +160,7 @@ html[data-theme=dark] .psub{color:var(--y)}@media(prefers-color-scheme:dark){htm
 .kgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .kc{border:1px solid var(--ln);border-radius:14px;padding:14px 16px;background:var(--soft)}.kc strong{direction:ltr;text-align:start;unicode-bidi:plaintext;display:block;font-size:28px;font-weight:800;line-height:1.1}.kc span{color:var(--sl);font-size:14px}
 .note{color:var(--sl);font-size:13.5px;margin-top:12px}
-.lab{border:1px dashed var(--ln);border-radius:16px;padding:16px;background:var(--soft)}
+.lab{padding:0}#t-try .outs{grid-template-columns:repeat(3,minmax(0,1fr))}
 .presets{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
 .presets button,.seg button{border:1px solid var(--ln);background:var(--card);border-radius:999px;padding:8px 14px;min-height:40px;cursor:pointer;font-weight:600;font-size:14px}
 .presets button.on,.seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -175,8 +175,10 @@ input[type=range]{width:100%;accent-color:var(--y2);height:28px}
 .thumbs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}.thumbs button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:#0d1115;aspect-ratio:16/10}.thumbs button.on{border-color:var(--y2)}.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.thumbs .v{display:grid;place-items:center;height:100%;color:#fff;font-size:16px}
 .frame img{cursor:zoom-in}
 .seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.net{width:100%;display:block;border-radius:12px;background:#12171c;margin-top:4px}
-#netTog button[aria-pressed=true]{background:var(--y);color:var(--dk);border-color:var(--y)}
+.net{width:100%;display:block;border-radius:12px;background:#0f2a2a;border:1px solid var(--ln);margin-top:4px}
+.hint{font-size:14px;color:var(--sl);margin:0 0 10px}
+.tog{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.tog button{min-height:42px;padding:0 14px;border-radius:999px;border:1px solid var(--ln);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:600;font-size:14px}.tog button[aria-pressed=true]{background:#1d6f6a;border-color:#1d6f6a;color:#fff}
+
 #lb{position:fixed;inset:0;z-index:60;background:rgba(5,8,10,.94);display:none;align-items:center;justify-content:center;padding:60px 12px 44px}#lb.on{display:flex}
 #lb img{max-width:100%;max-height:100%;border-radius:10px}
 #lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid #39434d;background:#161b21;color:#fff;font-size:22px;cursor:pointer}
@@ -253,36 +255,22 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
             <p class="note"><span class="en">Error index: seasonal-naive benchmark = 100. The model was built on open I-94 data; applying it to Jazan needs local hourly traffic counts and recalibration.</span><span class="ar">مؤشر الخطأ: النموذج المرجعي = 100. النموذج مبني على بيانات I-94 المفتوحة، وتطبيقه على جازان يحتاج عدًّا مروريًا ساعيًا محليًا وإعادة معايرة.</span></p>
           </div>
           <div class="tp" role="tabpanel" id="t-try" hidden>
-            <div class="seg" id="trySeg"><button type="button" class="on" data-k="q"><span class="en">Incident queue</span><span class="ar">طابور الحادث</span></button><button type="button" data-k="r"><span class="en">Reroute network</span><span class="ar">تغيير المسار</span></button></div>
-            <div class="lab" id="try-q">
-              <h4><span class="en">Scenario lab: what an incident does to one road segment</span><span class="ar">مختبر السيناريو: وش يسوي الحادث في مقطع طريق واحد</span></h4>
-              <p class="note" style="margin-top:6px"><span class="en">Starts from the MASAR example: an incident cuts a King Fahd Road segment from 2,340 to 585 vehicles/hour. Set the demand and the incident length and watch the queue.</span><span class="ar">يبدأ من مثال «مسار»: حادث يخفّض سعة مقطع على طريق الملك فهد من 2,340 إلى 585 مركبة/ساعة. حدّد الطلب ومدة الحادث وشوف الطابور.</span></p>
-              <div class="presets" id="qpre"></div>
-              <div class="sl">
-                <label for="qd"><span class="en">Demand (veh/h)</span><span class="ar">الطلب (مركبة/ساعة)</span> <b id="qdv"></b><input type="range" id="qd" min="200" max="2340" step="10" value="1800"></label>
-                <label for="qc"><span class="en">Capacity during incident (veh/h)</span><span class="ar">السعة وقت الحادث (مركبة/ساعة)</span> <b id="qcv"></b><input type="range" id="qc" min="0" max="2340" step="5" value="585"></label>
-                <label for="qt"><span class="en">Incident length (h)</span><span class="ar">مدة الحادث (ساعة)</span> <b id="qtv"></b><input type="range" id="qt" min="0.25" max="4" step="0.25" value="1"></label>
-              </div>
-              <div class="outs">
-                <div><strong id="qo1"></strong><span class="en">longest queue (veh)</span><span class="ar">أطول طابور (مركبة)</span></div>
-                <div><strong id="qo2"></strong><span class="en">time to clear after (h)</span><span class="ar">وقت التصريف بعده (ساعة)</span></div>
-                <div><strong id="qo3"></strong><span class="en">total delay (veh·h)</span><span class="ar">إجمالي التأخير (مركبة·ساعة)</span></div>
-              </div>
-              <svg class="chart" id="qchart" role="img" aria-label="Queue length over time"></svg>
-              <p class="note"><span class="en">Simplified single-segment queue model (normal capacity 2,340 veh/h) for illustration. The MASAR platform simulates the whole network.</span><span class="ar">نموذج طابور مبسّط لمقطع واحد (السعة العادية 2,340 مركبة/ساعة) للتوضيح. منصة «مسار» تحاكي الشبكة كاملة.</span></p>
-              <button class="btn" type="button" id="qreset" style="margin-top:12px;min-height:40px;font-size:14px"><span class="en">Reset to the MASAR example</span><span class="ar">رجّع مثال «مسار»</span></button>
-            </div>
-            <div class="lab" id="try-r" hidden>
-              <h4><span class="en">Add an event and watch the trip from A to B reroute</span><span class="ar">أضف حدث وشوف الرحلة من A إلى B كيف تغيّر طريقها</span></h4>
-              <p class="note" style="margin-top:6px"><span class="en">Like MASAR's scenario lab, on a small toy network.</span><span class="ar">مثل مختبر السيناريوهات في «مسار»، على شبكة صغيرة تجريبية.</span></p>
-              <div class="presets" id="netTog">
+            <div class="seg" id="trySeg"><button type="button" class="on" data-k="r"><span class="en">Scenario toy</span><span class="ar">لعبة السيناريوهات</span></button><button type="button" data-k="e"><span class="en">Forecast error</span><span class="ar">خطأ التنبؤ</span></button></div>
+            <div class="lab" id="try-r">
+              <p class="hint"><span class="en">Add an event and watch the trip from A to B reroute, like MASAR's scenario lab.</span><span class="ar">أضف حدث وشوف الرحلة من A إلى B كيف تغير مسارها، مثل مختبر السيناريوهات في مسار.</span></p>
+              <div class="tog" id="netTog">
                 <button type="button" aria-pressed="false" data-e="rain"><span class="en">Rain</span><span class="ar">أمطار</span></button>
                 <button type="button" aria-pressed="false" data-e="inc"><span class="en">Incident</span><span class="ar">حادث</span></button>
                 <button type="button" aria-pressed="false" data-e="clo"><span class="en">Closure</span><span class="ar">إغلاق</span></button>
               </div>
               <svg class="net" id="net" viewBox="0 0 520 300" role="img" aria-label="Toy road network"></svg>
-              <div class="outs"><div><strong id="nT"></strong><span class="en">trip time (min)</span><span class="ar">زمن الرحلة (دقيقة)</span></div><div><strong id="nD"></strong><span class="en">vs a normal day</span><span class="ar">مقارنة باليوم العادي</span></div><div><strong id="nS"></strong><span class="en">segments on route</span><span class="ar">مقطع في المسار</span></div></div>
-              <p class="note"><span class="en">Toy network for demonstration. The real platform runs on 1,775 nodes.</span><span class="ar">شبكة تجريبية للتوضيح. المنصة الحقيقية تشتغل على 1,775 عقدة.</span></p>
+              <div class="outs"><div><strong id="nT"></strong><span class="en">trip time (min)</span><span class="ar">زمن الرحلة (دقيقة)</span></div><div><strong id="nD"></strong><span class="en">vs normal day</span><span class="ar">مقارنة باليوم العادي</span></div><div><strong id="nS"></strong><span class="en">segments on route</span><span class="ar">مقطع في المسار</span></div></div>
+              <p class="note"><span class="en">Toy network for demonstration. The real platform runs on 1,775 nodes.</span><span class="ar">شبكة تجريبية للتوضيح فقط. المنصة الحقيقية تشتغل على 1,775 عقدة.</span></p>
+            </div>
+            <div class="lab" id="try-e" hidden>
+              <p class="hint"><span class="en">Benchmark error = 100. Pick a metric and compare.</span><span class="ar">خطأ النموذج المرجعي = 100. اختر المقياس وقارن.</span></p>
+              <div class="tog" id="errTog"><button type="button" aria-pressed="true" data-m="0">MAE</button><button type="button" aria-pressed="false" data-m="1">RMSE</button></div>
+              <div class="bars" id="errBars2"></div>
             </div>
           </div>
           <div class="plinks">
@@ -354,6 +342,30 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
 .calc h3{font-size:clamp(20px,2.4vw,24px)}
 .calc .sl label{color:var(--mt)}.calc .sl label b{color:#fff}
 .calc .outs div{background:#12171c;border-color:#262d35}.calc .outs span{color:var(--mt)}
+.calc .hint{color:var(--mt)}
+.lgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:6px}
+@media(max-width:860px){.lgrid{grid-template-columns:minmax(0,1fr)}}
+.ctl label{display:flex;justify-content:space-between;gap:10px;font-size:14px;margin-top:10px;color:#c7cfd6}
+.ctl label b{direction:ltr;unicode-bidi:isolate;font-weight:700;color:#fff}
+.ctl input[type=range]{width:100%;accent-color:var(--y);height:40px;margin:0}
+.out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.out>div{background:#12171c;border:1px solid #262d35;border-radius:12px;padding:12px}
+.out strong{display:block;font-size:24px;font-weight:800;line-height:1.1;color:#fff;direction:ltr;unicode-bidi:isolate}
+html[lang=ar] .out strong{text-align:right}
+.out>div>span{font-size:13px;color:var(--mt);line-height:1.35;display:block;margin-top:4px}
+.gauge{position:relative;height:18px;border-radius:9px;background:#262d35;margin:24px 0 8px}
+.gauge .f{position:absolute;inset-block:0;inset-inline-start:0;border-radius:9px;background:linear-gradient(90deg,var(--y2),#ff7b22);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+html[dir=rtl] .gauge .f{background:linear-gradient(270deg,var(--y2),#ff7b22)}
+.gauge .tg{position:absolute;top:-22px;bottom:-4px;width:2px;background:#fff}
+.gauge .tg>span{position:absolute;top:-2px;inset-inline-start:6px;font-size:12px;white-space:nowrap;font-weight:600;color:#fff}
+.split{display:flex;height:30px;border-radius:8px;overflow:hidden;font-size:12px;font-weight:600;color:#fff;margin-top:12px}
+.split div{display:flex;align-items:center;justify-content:center;transition:flex .4s;white-space:nowrap;overflow:hidden}
+.split .a{background:#b8860b}.split .b{background:#59636e}
+.verdict{font-weight:600;padding:10px 12px;border-radius:10px;background:#12171c;border:1px solid #262d35;margin-top:12px;color:#eef1f4}
+.verdict.ok{border-color:#2e8b57;color:#6fd39b}
+.defs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.defs>div{background:#12171c;border:1px solid #262d35;border-radius:10px;padding:10px 12px;font-size:14px;color:#c7cfd6}
+.defs b{display:block;color:var(--y)}
 .tgt{margin-top:14px}.tgt .tr{position:relative;height:16px;background:#262d35;border-radius:99px;overflow:hidden}.tgt .tr i{display:block;height:100%;background:var(--y);border-radius:99px;transition:width .4s}
 .tgt .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff;text-decoration:none}
 .calc .seg button{background:transparent;color:#cfd6dc;border-color:#39434d}.calc .seg button.on{background:var(--y);color:var(--dk);border-color:var(--y)}
@@ -386,38 +398,41 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
     <div class="calc rv" id="calc">
       <h3><span class="en">Try the line models</span><span class="ar">جرّب نماذج الخط</span></h3>
       <div class="seg" id="labSeg" style="margin-top:14px"><button type="button" class="on" data-lab="tp"><span class="en">Throughput vs ~75 T/H</span><span class="ar">الإنتاجية مقابل ~75 طن/ساعة</span></button><button type="button" data-lab="dt"><span class="en">Downtime in tons</span><span class="ar">التوقف بالأطنان</span></button></div>
-      <div id="lab-tp">
-      <p class="note" style="margin-top:6px"><span class="en">Uses the cycle I assessed: 72 s billet-to-bar plus a 5 s gap, against the ~75 T/H target. Change the inputs and see how far the line is from target.</span><span class="ar">مبنية على الدورة اللي قيّمتها: 72 ثانية من البليت للقضيب وفجوة 5 ثواني، مقابل هدف ~75 طن/ساعة. غيّر المدخلات وشوف كم يبعد الخط عن الهدف.</span></p>
-      <div class="presets" id="gapm"><button type="button" data-g="out" class="on"><span class="en">Gap after the 72 s (77 s per billet)</span><span class="ar">الفجوة بعد الـ72 ث (77 ث للبليت)</span></button><button type="button" data-g="in"><span class="en">Gap inside the 72 s</span><span class="ar">الفجوة داخل الـ72 ث</span></button></div>
-      <div class="presets" id="mpre"></div>
-      <div class="sl">
-        <label for="mc"><span class="en">Cycle time (s)</span><span class="ar">زمن الدورة (ث)</span> <b id="mcv"></b><input type="range" id="mc" min="40" max="120" step="1" value="72"></label>
-        <label for="mg"><span class="en">Gap time (s)</span><span class="ar">زمن الفجوة (ث)</span> <b id="mgv"></b><input type="range" id="mg" min="0" max="30" step="1" value="5"></label>
-        <label for="mm"><span class="en">Billet mass (t)</span><span class="ar">وزن البليت (طن)</span> <b id="mmv"></b><input type="range" id="mm" min="0.5" max="3" step="0.01" value="1.6"></label>
-        <label for="ma"><span class="en">Availability (%)</span><span class="ar">الجاهزية (%)</span> <b id="mav"></b><input type="range" id="ma" min="50" max="100" step="1" value="100"></label>
-      </div>
-      <div class="outs">
-        <div><strong id="mo1"></strong><span class="en">billets per hour</span><span class="ar">بليت في الساعة</span></div>
-        <div><strong id="mo2"></strong><span class="en">tons per hour</span><span class="ar">طن في الساعة</span></div>
-        <div><strong id="mo3"></strong><span class="en">billet mass for 75 T/H</span><span class="ar">الوزن المطلوب لـ 75 طن/ساعة</span></div>
-      </div>
-      <div class="tgt"><div class="tr"><i id="mbar"></i><u id="mtgt"></u></div><p id="mmsg"></p></div>
-      <p class="note"><span class="en">Calculator for illustration, with two readings of the 5 s gap. Billet mass and availability are your inputs, not plant data.</span><span class="ar">حاسبة للتوضيح، فيها قراءتين لفجوة الـ5 ثواني. وزن البليت والجاهزية مدخلات منك، مو بيانات المصنع.</span></p>
-      </div>
-      <div id="lab-dt" hidden>
-        <p class="note" style="margin-top:0"><span class="en">What would cutting part of the 2,140 minutes of downtime give back? Pick a running rate and a share to remove.</span><span class="ar">وش نسترجع لو قللنا جزء من الـ2,140 دقيقة توقف؟ اختر معدل التشغيل والنسبة اللي نقضي عليها.</span></p>
-        <div class="sl">
-          <label for="dr"><span class="en">Line rate while running (T/H)</span><span class="ar">معدل الخط أثناء التشغيل (طن/ساعة)</span> <b id="drv"></b><input type="range" id="dr" min="30" max="100" step="1" value="75"></label>
-          <label for="dp"><span class="en">Share of downtime removed (%)</span><span class="ar">نسبة التوقف اللي نقضي عليها (%)</span> <b id="dpv"></b><input type="range" id="dp" min="0" max="100" step="5" value="25"></label>
+      <p class="hint" style="margin-top:6px"><span class="en">Two small models built from the numbers above. Move the sliders and watch the line respond.</span><span class="ar">نموذجين صغيرين مبنيين على الأرقام اللي فوق. حرّك المؤشرات وشوف كيف يتغير الخط.</span></p>
+      <div id="lab-tp"><div class="lgrid">
+        <div class="ctl">
+          <label for="tpC"><span><span class="en">Billet-to-bar cycle time (s)</span><span class="ar">زمن الدورة من البليت للقضيب (ث)</span></span><b id="tpCv"></b></label><input type="range" id="tpC" min="40" max="120" step="1" value="72">
+          <label for="tpG"><span><span class="en">Gap time inside the cycle (s)</span><span class="ar">زمن الفجوة داخل الدورة (ث)</span></span><b id="tpGv"></b></label><input type="range" id="tpG" min="0" max="20" step="1" value="5">
+          <label for="tpM"><span><span class="en">Billet mass (t) · assumed</span><span class="ar">وزن البليت (طن) · افتراضي</span></span><b id="tpMv"></b></label><input type="range" id="tpM" min="0.5" max="3" step="0.05" value="1.5">
+          <label for="tpA"><span><span class="en">Line availability (%)</span><span class="ar">جاهزية الخط (%)</span></span><b id="tpAv"></b></label><input type="range" id="tpA" min="50" max="100" step="1" value="100">
         </div>
-        <div class="outs">
-          <div><strong>2,140</strong><span class="en">minutes evaluated</span><span class="ar">دقيقة تم تقييمها</span></div>
-          <div><strong id="do1"></strong><span class="en">tons not rolled at this rate</span><span class="ar">طن ما انتج بهذا المعدل</span></div>
-          <div><strong id="do2"></strong><span class="en">tons given back</span><span class="ar">طن نسترجعها</span></div>
+        <div>
+          <div class="out"><div><strong id="tpO1"></strong><span><span class="en">billets per hour</span><span class="ar">بليت في الساعة</span></span></div><div><strong id="tpO2"></strong><span><span class="en">tons per hour</span><span class="ar">طن في الساعة</span></span></div><div><strong id="tpO3"></strong><span><span class="en">of the ~75 T/H target</span><span class="ar">من هدف ~75 طن/ساعة</span></span></div></div>
+          <div class="gauge"><div class="f" id="tpF"></div><div class="tg" id="tpT"><span><span class="en">75 T/H target</span><span class="ar">الهدف 75</span></span></div></div>
+          <div class="split"><div class="a" id="tpSa"></div><div class="b" id="tpSb"></div></div>
+          <div class="verdict" id="tpV"></div>
+          <p class="note"><span class="en">Uses the 72 s cycle and 5 s gap I measured. Billet mass is an adjustable assumption, not plant data.</span><span class="ar">مبني على زمن الدورة 72 ثانية والفجوة 5 ثواني اللي قستها. وزن البليت قيمة افتراضية تقدر تغيرها، مو من بيانات المصنع.</span></p>
         </div>
-        <div class="tgt"><div class="tr"><i id="dbar"></i></div><p id="dmsg"></p></div>
-        <p class="note"><span class="en">2,140 min (~35.7 h) is the downtime I sorted into mechanical, electrical, quality and disruption. Tons are an estimate at the rate you pick.</span><span class="ar">2,140 دقيقة (~35.7 ساعة) هي التوقفات اللي صنفتها: ميكانيكي، كهربائي، جودة، تعطّل. الأطنان تقدير حسب المعدل اللي تختاره.</span></p>
-      </div>
+      </div></div>
+      <div id="lab-dt" hidden><div class="lgrid">
+        <div class="ctl">
+          <label for="dtR"><span><span class="en">Line rate while running (T/H)</span><span class="ar">معدل الخط أثناء التشغيل (طن/ساعة)</span></span><b id="dtRv"></b></label><input type="range" id="dtR" min="30" max="100" step="1" value="75">
+          <label for="dtP"><span><span class="en">Share of downtime eliminated (%)</span><span class="ar">نسبة التوقف اللي نقضي عليها (%)</span></span><b id="dtPv"></b></label><input type="range" id="dtP" min="0" max="100" step="5" value="25">
+          <div class="defs">
+            <div><b><span class="en">Mechanical</span><span class="ar">ميكانيكي</span></b><span class="en">Equipment and moving parts</span><span class="ar">المعدات والأجزاء المتحركة</span></div>
+            <div><b><span class="en">Electrical</span><span class="ar">كهربائي</span></b><span class="en">Power, drives and controls</span><span class="ar">الكهرباء والمحركات والتحكم</span></div>
+            <div><b><span class="en">Quality (Q)</span><span class="ar">جودة (Q)</span></b><span class="en">Stops caused by quality issues</span><span class="ar">توقفات بسبب مشاكل الجودة</span></div>
+            <div><b><span class="en">Disruption (D)</span><span class="ar">تعطّل (D)</span></b><span class="en">Other process disruptions</span><span class="ar">انقطاعات تشغيلية ثانية</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="out"><div><strong>2,140</strong><span><span class="en">minutes evaluated</span><span class="ar">دقيقة تم تقييمها</span></span></div><div><strong id="dtO1"></strong><span><span class="en">tons not rolled at this rate</span><span class="ar">طن ما انتج بهذا المعدل</span></span></div><div><strong id="dtO2"></strong><span><span class="en">tons recovered</span><span class="ar">طن نسترجعها</span></span></div></div>
+          <div class="gauge" style="margin-top:14px"><div class="f" id="dtF"></div></div>
+          <div class="verdict" id="dtV"></div>
+          <p class="note"><span class="en">2,140 min (~35.7 h) is the downtime I categorised into the four types on the left. Tons are an estimate at the rate you pick.</span><span class="ar">2,140 دقيقة (~35.7 ساعة) هي التوقفات اللي صنفتها للأنواع الأربعة. الأطنان تقدير حسب المعدل اللي تختاره.</span></p>
+        </div>
+      </div></div>
+</div>
     </div>
   </div>
 </section>
@@ -681,7 +696,7 @@ ds.forEach(s=>s.addEventListener('click',()=>{dset(+s.dataset.i);dplay()}));dset
 
 /* ---------- carousel ---------- */
 const tr=$('track');
-tr.innerHTML=slides.map((s,i)=>`<figure class="slide" data-i="${i}"><div class="frame">${s.v?`<video src="${s.v}" poster="${s.p}" controls playsinline muted preload="none"></video>`:`<img src="${s.i}" alt="" loading="lazy">`}</div><figcaption>${T(...s.c)}</figcaption></figure>`).join('');
+tr.innerHTML=slides.map((s,i)=>`<figure class="slide" data-i="${i}"><div class="frame">${s.v?`<video src="${s.v}" poster="${s.p}" controls playsinline muted preload="metadata"></video>`:`<img src="${s.i}" alt="" loading="lazy">`}</div><figcaption>${T(...s.c)}</figcaption></figure>`).join('');
 $('dots').innerHTML=slides.map(()=>'<i></i>').join('');
 const sl=[...tr.children],dots=[...$('dots').children];let ci=0;
 const sgo=(n,b)=>tr.scrollTo({left:(root.dir==='rtl'?-1:1)*n*tr.clientWidth,behavior:b||'smooth'});
@@ -702,34 +717,16 @@ if(root.dir==='rtl'){$('prev').textContent='›';$('next').textContent='‹'}
 
 /* ---------- tabs ---------- */
 const tabs=[...document.querySelectorAll('#ptabs [role=tab]')];
-tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);$(x.getAttribute('aria-controls')).hidden=!on});if(t.id==='tb-res'){bars();countIn($('t-res'))}if(t.id==='tb-try'){qdraw();drawNet()}}));
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);$(x.getAttribute('aria-controls')).hidden=!on});if(t.id==='tb-res'){bars();countIn($('t-res'))}if(t.id==='tb-try'){drawNet();drawErr()}}));
 $('ptabs').addEventListener('keydown',e=>{const i=tabs.indexOf(document.activeElement);if(i<0)return;let n=i;if(e.key==='ArrowRight')n=(i+(root.dir==='rtl'?-1:1)+4)%4;if(e.key==='ArrowLeft')n=(i+(root.dir==='rtl'?1:-1)+4)%4;if(n!==i){tabs[n].focus();tabs[n].click()}});
 const bars=()=>{$('errbars').innerHTML=[["Seasonal-naive benchmark","النموذج المرجعي",100,""],["SARIMA · MAE","SARIMA · MAE",57,"m"],["SARIMA · RMSE","SARIMA · RMSE",49,"m"]].map(([e,a,v,c])=>`<div class="row ${c}"><span>${T(e,a)}</span><div class="tr"><i style="width:0"></i></div><b>${v}${c?` <small>(−${100-v}%)</small>`:''}</b></div>`).join('');requestAnimationFrame(()=>requestAnimationFrame(()=>$('errbars').querySelectorAll('i').forEach((i,k)=>i.style.width=[100,57,49][k]+'%')))};
 
-/* ---------- queue model ---------- */
-const CN=2340,qp=[["MASAR example","مثال «مسار»",1800,585,1],["Light traffic","حركة خفيفة",500,585,1],["Half capacity","نص السعة",1800,1170,1],["Long incident","حادث طويل",1800,585,3]];
-$('qpre').innerHTML=qp.map((p,i)=>`<button type="button" data-q="${i}">${T(p[0],p[1])}</button>`).join('');
-const qset=(d,c,t)=>{$('qd').value=d;$('qc').value=c;$('qt').value=t;qdraw()};
-$('qpre').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(b){const p=qp[+b.dataset.q];qset(p[2],p[3],p[4])}});
-$('qreset').addEventListener('click',()=>qset(1800,585,1));
-function qdraw(){const d=+$('qd').value,c=+$('qc').value,t=+$('qt').value;
- $('qdv').textContent=fmt(d);$('qcv').textContent=fmt(c);$('qtv').textContent=fmt(t,2);
- [...$('qpre').children].forEach((b,i)=>{const p=qp[i];b.classList.toggle('on',p[2]===d&&p[3]===c&&p[4]===t)});
- const q=Math.max(0,(d-c)*t),clr=q>0?(d<CN?q/(CN-d):Infinity):0,del=q>0&&isFinite(clr)?.5*q*(t+clr):Infinity;
- $('qo1').textContent=fmt(q);$('qo2').textContent=q===0?'0':isFinite(clr)?fmt(clr,2):'—';$('qo3').textContent=q===0?'0':isFinite(del)?fmt(del):'—';
- const svg=$('qchart'),W=svg.clientWidth||520,H=170,pl=44,pr=12,pt=14,pb=26,col=getComputedStyle(document.body).color;
- const tend=Math.max(t+(isFinite(clr)?clr:t),t+.5),qmax=Math.max(q,10),x=v=>pl+(W-pl-pr)*v/tend,y=v=>H-pb-(H-pt-pb)*v/qmax;
- const pts=q===0?`${x(0)},${y(0)} ${x(tend)},${y(0)}`:isFinite(clr)?`${x(0)},${y(0)} ${x(t)},${y(q)} ${x(t+clr)},${y(0)} ${x(tend)},${y(0)}`:`${x(0)},${y(0)} ${x(t)},${y(q)} ${x(tend)},${y(q)}`;
- const ticks=[0,tend/2,tend].map(v=>`<text x="${x(v)}" y="${H-8}" font-size="12" fill="currentColor" opacity=".6" text-anchor="middle">${fmt(v,1)} h</text>`).join('');
- svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.color=col;
- svg.innerHTML=`<rect x="${x(0)}" y="${pt}" width="${x(t)-x(0)}" height="${H-pt-pb}" fill="#ff7a6b" opacity=".12"/><text x="${x(t/2)}" y="${pt+14}" font-size="12" fill="#e5533f" text-anchor="middle">${L()?'الحادث':'incident'}</text>
- <line x1="${pl}" y1="${y(0)}" x2="${W-pr}" y2="${y(0)}" stroke="currentColor" opacity=".25"/><text x="${pl-6}" y="${y(qmax)+4}" font-size="12" fill="currentColor" opacity=".6" text-anchor="end">${fmt(qmax)}</text><text x="${pl-6}" y="${y(0)+4}" font-size="12" fill="currentColor" opacity=".6" text-anchor="end">0</text>
- <polyline points="${pts}" fill="none" stroke="#e0a800" stroke-width="3" stroke-linejoin="round"/>${ticks}`}
-['qd','qc','qt'].forEach(i=>$(i).addEventListener('input',qdraw));
-const qro=new ResizeObserver(()=>{if(!$('t-try').hidden)qdraw()});qro.observe($('qchart'));
-
 /* ---------- reroute toy ---------- */
-$('trySeg').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;[...$('trySeg').children].forEach(x=>x.classList.toggle('on',x===b));$('try-q').hidden=b.dataset.k!=='q';$('try-r').hidden=b.dataset.k!=='r';b.dataset.k==='q'?qdraw():drawNet()});
+$('trySeg').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;[...$('trySeg').children].forEach(x=>x.classList.toggle('on',x===b));$('try-e').hidden=b.dataset.k!=='e';$('try-r').hidden=b.dataset.k!=='r';b.dataset.k==='e'?drawErr():drawNet()});
+let em=0;
+const drawErr=()=>{const v=em?49:57,nm=em?'RMSE':'MAE';$('errBars2').innerHTML=[['Seasonal-naive','المرجعي البسيط',100,''],['SARIMA','SARIMA',v,'m']].map(([e,a,w,c])=>`<div class="row ${c}"><span>${T(e,a)}</span><div class="tr"><i style="width:0" data-w="${w}"></i></div><b>${w}</b></div>`).join('')+`<p class="note">${T(`${nm}: SARIMA is ${100-v}% lower than the benchmark.`,`${nm}: نموذج SARIMA أقل بـ${100-v}% من المرجع.`)}</p>`;
+ requestAnimationFrame(()=>requestAnimationFrame(()=>$('errBars2').querySelectorAll('i').forEach(i=>i.style.width=i.dataset.w+'%')))};
+$('errTog').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;em=+b.dataset.m;[...$('errTog').children].forEach(x=>x.setAttribute('aria-pressed',x===b));drawErr()});
 const COLS=6,ROWS=4,NX=c=>50+c*84,NY=r=>50+r*66,nodes=[];for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++)nodes.push([NX(c),NY(r)]);
 const nid=(c,r)=>r*COLS+c,E=[];
 for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){if(c<COLS-1)E.push([nid(c,r),nid(c+1,r),r===1||r===2?2.2:3.4]);if(r<ROWS-1)E.push([nid(c,r),nid(c,r+1),3])}
@@ -742,13 +739,13 @@ const route=()=>{const n=nodes.length,d=Array(n).fill(Infinity),pv=Array(n).fill
  const path=[],es=[];for(let v=B0;v!==-1;v=pv[v]){path.unshift(v);if(pe[v]>=0)es.unshift(pe[v])}return{t:d[B0],path,es}};
 const base=route().t;let carP=0,curPath=null;
 function drawNet(){const r=route();curPath=r.path;const onE=new Set(r.es);
- $('net').innerHTML=`<rect width="520" height="300" fill="${ev.rain?'#0f1d27':'#12171c'}"/>`+(ev.rain?Array.from({length:60},(_,i)=>`<line x1="${(i*53)%520}" y1="${(i*37)%300}" x2="${(i*53)%520-6}" y2="${(i*37)%300+14}" stroke="#8fd3ff" stroke-opacity=".35" stroke-width="1.5"/>`).join(''):'')+
+ $('net').innerHTML=`<rect width="520" height="300" fill="${ev.rain?'#0d2433':'#0f2a2a'}"/>`+(ev.rain?Array.from({length:60},(_,i)=>`<line x1="${(i*53)%520}" y1="${(i*37)%300}" x2="${(i*53)%520-6}" y2="${(i*37)%300+14}" stroke="#7fb8d6" stroke-opacity=".35" stroke-width="1.5"/>`).join(''):'')+
   E.map((e,k)=>{const a=nodes[e[0]],b=nodes[e[1]],cl=ev.clo&&k===CLO,ic=ev.inc&&k===INC,main=E[k][2]<3;
-   return `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${cl?'#ff6b5a':ic?'#ff9a3c':onE.has(k)?'#ffd84a':main?'#56616b':'#39434d'}" stroke-width="${onE.has(k)?6:main?4:3}" stroke-linecap="round" ${cl?'stroke-dasharray="6 6"':''}/>`+(ic?`<text x="${(a[0]+b[0])/2}" y="${a[1]-10}" text-anchor="middle" font-size="15" fill="#ff9a3c" font-weight="800">!</text>`:'')+(cl?`<text x="${(a[0]+b[0])/2}" y="${a[1]-10}" text-anchor="middle" fill="#ff6b5a" font-size="14" font-weight="800">✕</text>`:'')}).join('')+
-  nodes.map(n=>`<circle cx="${n[0]}" cy="${n[1]}" r="4" fill="#9ba7b2"/>`).join('')+
-  [[A0,'A','#ffffff'],[B0,'B','#ffd84a']].map(x=>`<circle cx="${nodes[x[0]][0]}" cy="${nodes[x[0]][1]}" r="13" fill="${x[2]}"/><text x="${nodes[x[0]][0]}" y="${nodes[x[0]][1]+5}" text-anchor="middle" font-size="14" font-weight="800" fill="#101418">${x[1]}</text>`).join('')+
-  `<circle id="car" r="7" fill="#ff9a3c" stroke="#fff" stroke-width="2"/>`;
- $('nT').textContent=fmt(r.t,1);const dd=(r.t/base-1)*100;$('nD').textContent=(dd>=0?'+':'−')+fmt(Math.abs(dd))+'%';$('nS').textContent=r.es.length;carP=0}
+   return `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${cl?'#ff5a6e':ic?'#ffb347':onE.has(k)?'#5ef0c8':main?'#3f7a72':'#2d5552'}" stroke-width="${onE.has(k)?6:main?4:3}" stroke-linecap="round" ${cl?'stroke-dasharray="6 6"':''}/>`+(ic?`<text x="${(a[0]+b[0])/2}" y="${a[1]-10}" text-anchor="middle" font-size="16">⚠</text>`:'')+(cl?`<text x="${(a[0]+b[0])/2}" y="${a[1]-10}" text-anchor="middle" fill="#ff5a6e" font-size="14" font-weight="700">✕</text>`:'')}).join('')+
+  nodes.map(n=>`<circle cx="${n[0]}" cy="${n[1]}" r="4" fill="#9fd8cc"/>`).join('')+
+  [[A0,'A','#ffffff'],[B0,'B','#ffd29a']].map(x=>`<circle cx="${nodes[x[0]][0]}" cy="${nodes[x[0]][1]}" r="13" fill="${x[2]}"/><text x="${nodes[x[0]][0]}" y="${nodes[x[0]][1]+5}" text-anchor="middle" font-size="14" font-weight="800" fill="#101418">${x[1]}</text>`).join('')+
+  `<circle id="car" r="7" fill="#ff7b22" stroke="#fff" stroke-width="2"/>`;
+ $('nT').textContent=fmt(r.t,1);const dd=(r.t/base-1)*100;$('nD').innerHTML='<bdi dir="ltr">'+(dd>=0?'+':'−')+fmt(Math.abs(dd))+'%</bdi>';$('nS').textContent=r.es.length;carP=0}
 $('netTog').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;const k=b.dataset.e;ev[k]=!ev[k];b.setAttribute('aria-pressed',ev[k]);drawNet()});
 const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const carLoop=()=>{const car=$('car');if(car&&curPath&&curPath.length>1&&!$('try-r').hidden&&!$('t-try').hidden){carP=(carP+0.012*(ev.rain?0.75:1))%(curPath.length-1);const i=Math.floor(carP),f=carP-i,a=nodes[curPath[i]],b=nodes[curPath[i+1]];car.setAttribute('cx',a[0]+(b[0]-a[0])*f);car.setAttribute('cy',a[1]+(b[1]-a[1])*f)}requestAnimationFrame(carLoop)};
@@ -806,25 +803,22 @@ $('xres').innerHTML=xr.map((r,i)=>`<button class="xc" type="button" aria-expande
 $('xres').addEventListener('click',e=>{const b=e.target.closest('.xc');if(!b)return;const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o)});
 
 /* ---------- mill calculator ---------- */
-const mp=[["Assessed cycle","الدورة اللي قيّمتها",72,5],["Close the gap","بدون فجوة",72,0],["Slower line","خط أبطأ",85,5]];
-$('mpre').innerHTML=mp.map((p,i)=>`<button type="button" data-m="${i}">${T(p[0],p[1])}</button>`).join('');
-$('mpre').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){const p=mp[+b.dataset.m];$('mc').value=p[2];$('mg').value=p[3];mdraw()}});
-let gin=false;
-$('gapm').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;gin=b.dataset.g==='in';[...$('gapm').children].forEach(x=>x.classList.toggle('on',x===b));mdraw()});
-function mdraw(){const c=+$('mc').value,g=+$('mg').value,m=+$('mm').value,a=+$('ma').value;
- $('mcv').textContent=c;$('mgv').textContent=g;$('mmv').textContent=fmt(m,2);$('mav').textContent=a;
- [...$('mpre').children].forEach((b,i)=>b.classList.toggle('on',mp[i][2]===c&&mp[i][3]===g));
- const cyc=gin?Math.max(c,g+1):c+g,bph=3600/cyc,tph=bph*m*a/100,need=75*cyc/3600/(a/100);
- $('mo1').textContent=fmt(bph,1);$('mo2').textContent=fmt(tph,1);$('mo3').textContent=fmt(need,2)+(L()?' طن':' t');
- const sc=Math.max(tph,75)*1.15;$('mbar').style.width=(tph/sc*100)+'%';$('mtgt').style.insetInlineStart=(75/sc*100)+'%';
- const df=tph-75;$('mmsg').innerHTML=Math.abs(df)<.5?T('On target: 75 T/H.','على الهدف: 75 طن/ساعة.'):df>0?T(`${fmt(df,1)} T/H above the 75 T/H target.`,`أعلى من هدف 75 طن/ساعة بـ ${fmt(df,1)} طن/ساعة.`):T(`${fmt(-df,1)} T/H short of the 75 T/H target.`,`أقل من هدف 75 طن/ساعة بـ ${fmt(-df,1)} طن/ساعة.`)}
-['mc','mg','mm','ma'].forEach(i=>$(i).addEventListener('input',mdraw));
-$('mm').value=(75*77/3600).toFixed(2);mdraw();
-$('labSeg').addEventListener('click',e=>{const b=e.target.closest('[data-lab]');if(!b)return;[...$('labSeg').children].forEach(x=>x.classList.toggle('on',x===b));$('lab-tp').hidden=b.dataset.lab!=='tp';$('lab-dt').hidden=b.dataset.lab!=='dt';ddraw()});
-function ddraw(){const r=+$('dr').value,p=+$('dp').value;$('drv').textContent=r;$('dpv').textContent=p;
- const lost=2140/60*r,rec=lost*p/100,h=2140*p/100/60;$('do1').textContent=fmt(lost);$('do2').textContent=fmt(rec);$('dbar').style.width=p+'%';
- $('dmsg').innerHTML=T(`Removing ${p}% of the downtime gives back about ${fmt(h,1)} h of rolling, roughly ${fmt(rec)} t.`,`لو قضينا على ${p}% من التوقف نسترجع تقريبًا ${fmt(h,1)} ساعة درفلة، يعني حوالي ${fmt(rec)} طن.`)}
-['dr','dp'].forEach(i=>$(i).addEventListener('input',ddraw));ddraw();
+$('labSeg').addEventListener('click',e=>{const b=e.target.closest('[data-lab]');if(!b)return;[...$('labSeg').children].forEach(x=>x.classList.toggle('on',x===b));$('lab-tp').hidden=b.dataset.lab!=='tp';$('lab-dt').hidden=b.dataset.lab!=='dt';runLabs()});
+const gv=id=>+$(id).value;
+function runTP(){let C=gv('tpC'),G=gv('tpG');if(G>=C){G=C-1;$('tpG').value=G}const M=gv('tpM'),A=gv('tpA');
+ const sU=L()?' ث':' s',tU=L()?' طن':' t';$('tpCv').textContent=C+sU;$('tpGv').textContent=G+sU;$('tpMv').textContent=M.toFixed(2)+tU;$('tpAv').textContent=A+'%';
+ const bph=3600/C,tph=bph*M*A/100,pct=tph/75*100;
+ $('tpO1').textContent=fmt(bph,1);$('tpO2').textContent=fmt(tph,1);$('tpO3').textContent=fmt(pct)+'%';
+ const mx=Math.max(110,tph*1.05);$('tpF').style.width=Math.min(100,tph/mx*100)+'%';$('tpT').style.insetInlineStart=(75/mx*100)+'%';
+ const roll=(C-G)/C*100;$('tpSa').style.flex=String(roll);$('tpSb').style.flex=String(100-roll);
+ $('tpSa').innerHTML=T(`Rolling ${fmt(C-G)} s`,`درفلة ${fmt(C-G)} ث`);$('tpSb').innerHTML=G?T(`Gap ${G} s`,`فجوة ${G} ث`):'';
+ const v=$('tpV');v.classList.toggle('ok',tph>=75);
+ v.innerHTML=tph>=75?T(`On target: ${fmt(tph,1)} T/H at ${fmt(bph,1)} billets an hour.`,`على الهدف: ${fmt(tph,1)} طن/ساعة بمعدل ${fmt(bph,1)} بليت بالساعة.`):T(`Short by ${fmt(75-tph,1)} T/H. Cutting the cycle to ${fmt(3600*M*A/100/75)} s would reach 75.`,`ناقص ${fmt(75-tph,1)} طن/ساعة. لو نزل زمن الدورة إلى ${fmt(3600*M*A/100/75)} ثانية نوصل 75.`)}
+function runDT(){const r=gv('dtR'),p=gv('dtP');$('dtRv').textContent=r+(L()?' طن/س':' T/H');$('dtPv').textContent=p+'%';
+ const lost=2140/60*r,rec=lost*p/100;$('dtO1').textContent=fmt(lost);$('dtO2').textContent=fmt(rec);$('dtF').style.width=p+'%';
+ $('dtV').innerHTML=T(`Removing ${p}% of the downtime gives back ~${fmt(2140*p/100/60,1)} h of rolling, about ${fmt(rec)} t.`,`لو قضينا على ${p}% من التوقف نسترجع ~${fmt(2140*p/100/60,1)} ساعة درفلة، يعني تقريباً ${fmt(rec)} طن.`)}
+const runLabs=()=>{runTP();runDT()};
+['tpC','tpG','tpM','tpA','dtR','dtP'].forEach(i=>$(i).addEventListener('input',runLabs));runLabs();
 
 /* ---------- skills ---------- */
 const useHTML=u=>{if(u[0].startsWith('cert:')){const c=certs.find(x=>x.id===u[0].slice(5));return `<a class="use" href="#certs" data-cert="${c.id}"><span><b><bdi>${c.s}</bdi></b><small>${T(c.iss[0]+' · '+c.y,c.iss[1]+' ‏·‏ '+c.y)}</small></span><em>${T('View','عرض')} →</em></a>`}
@@ -861,7 +855,7 @@ const wobs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[...
 
 /* ---------- language ---------- */
 const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}
- $('prev').textContent=l==='ar'?'›':'‹';$('next').textContent=l==='ar'?'‹':'›';dset(di);skShow(cur);mdraw();ddraw();setLabels();if(pin>=0)showSt(pin);playLbl();tourLbl();if(!$('t-try').hidden){qdraw();drawNet()}sgo(ci,'auto');if(dlg.open&&cidx>=0)openCert(LC[cidx].id)};
+ $('prev').textContent=l==='ar'?'›':'‹';$('next').textContent=l==='ar'?'‹':'›';dset(di);skShow(cur);runLabs();setLabels();if(pin>=0)showSt(pin);playLbl();tourLbl();if(!$('t-try').hidden){drawNet();drawErr()}sgo(ci,'auto');if(dlg.open&&cidx>=0)openCert(LC[cidx].id)};
 $('lang').addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
 }
 </script>
