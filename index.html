@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ibrahim Alezi portfolio</title>
 <meta name="claude:search" content="A bilingual English and Arabic portfolio website for an industrial engineer, with a language switch, dark hero and large portrait. Certificates open in a viewer, the graduation project has a media carousel, Problem, Method, Results and Try it tabs with a traffic queue model, experience cards expand, a rolling mill throughput calculator, and skills link to where they were used. Like an interactive CV or resume site.">
+<meta name="description" content="Ibrahim Alezi, Industrial Engineer: process improvement, QA/QC, production planning, supply chain, SAP and Lean Six Sigma. CO-OP at Solb Steel and the MASAR traffic forecasting project.">
+<meta property="og:type" content="website"><meta property="og:title" content="Ibrahim Alezi · Industrial Engineer"><meta property="og:description" content="Process improvement, QA/QC, Lean Six Sigma, SAP, and the MASAR traffic forecasting platform."><meta property="og:url" content="https://ibra5354.github.io/"><meta property="og:image" content="https://ibra5354.github.io/portrait.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23101418'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='800' font-size='27' text-anchor='middle' fill='%23ffd84a'%3EIA%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -69,6 +72,11 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
 .cline{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px;color:#9ba7b2;font-size:15px}.cline a{text-decoration:none}.cline a:hover{color:#fff;text-decoration:underline}
 .portrait{justify-self:center;width:min(100%,440px);aspect-ratio:843/865;border-radius:28px;padding:8px;background:linear-gradient(160deg,var(--y),var(--y2) 30%,#2b343d 70%,#3b454f)}
 .portrait img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:22px}
+.hstats{max-width:1240px;margin:clamp(30px,4vw,48px) auto 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #262d35}
+.hstats div{padding:18px 18px 4px;border-inline-end:1px solid #262d35}.hstats div:last-child{border:0}
+.hstats strong{display:block;font-size:clamp(26px,3.2vw,38px);font-weight:800;line-height:1;color:#fff;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}html[lang=ar] .hstats strong{text-align:right}
+.hstats span{display:block;color:var(--mt);font-size:14px;margin-top:8px;line-height:1.4}
+@media(max-width:760px){.hstats{grid-template-columns:repeat(2,minmax(0,1fr))}.hstats div{border-bottom:1px solid #262d35;padding-bottom:16px}.hstats div:nth-child(2){border-inline-end:0}}
 @media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{order:-1;width:min(78vw,320px)}}
 </style>
 <header class="band hero" id="top">
@@ -91,6 +99,12 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
       </div>
     </div>
     <div class="portrait"><img src="portrait.jpg?v=2" alt="Ibrahim Alezi" width="440" height="451"></div>
+  </div>
+  <div class="hstats" id="hstats">
+    <div><strong data-n="11400" data-p="+">11,400+</strong><span><span class="en">tons of billet production data analysed</span><span class="ar">طن بليت في بيانات الإنتاج اللي حللتها</span></span></div>
+    <div><strong data-n="2140">2,140</strong><span><span class="en">minutes of downtime sorted by root cause</span><span class="ar">دقيقة توقف صنّفتها حسب السبب الجذري</span></span></div>
+    <div><strong data-n="48187">48,187</strong><span><span class="en">hourly traffic records modelled in MASAR</span><span class="ar">سجل مروري ساعي في مشروع مسار</span></span></div>
+    <div><strong data-n="5">5</strong><span><span class="en">certificates, incl. Six Sigma Green Belt</span><span class="ar">شهادات، منها الحزام الأخضر</span></span></div>
   </div>
 </header>
 
@@ -157,6 +171,25 @@ input[type=range]{width:100%;accent-color:var(--y2);height:28px}
 .outs div{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:10px 12px}.outs strong{display:block;font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}.outs span{font-size:13px;color:var(--sl)}
 @media(max-width:480px){.outs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
 .chart{width:100%;height:170px;display:block;margin-top:12px;direction:ltr}
+.ppills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.ppills a{border:1px solid var(--ln);background:var(--card);border-radius:999px;padding:9px 16px;font-weight:700;text-decoration:none;font-size:15px}.ppills a:hover{border-color:var(--ink)}
+.thumbs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:10px}.thumbs button{padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:#0d1115;aspect-ratio:16/10}.thumbs button.on{border-color:var(--y2)}.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}.thumbs .v{display:grid;place-items:center;height:100%;color:#fff;font-size:16px}
+.frame img{cursor:zoom-in}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}.seg button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.net{width:100%;display:block;border-radius:12px;background:#12171c;margin-top:4px}
+#netTog button[aria-pressed=true]{background:var(--y);color:var(--dk);border-color:var(--y)}
+#lb{position:fixed;inset:0;z-index:60;background:rgba(5,8,10,.94);display:none;align-items:center;justify-content:center;padding:60px 12px 44px}#lb.on{display:flex}
+#lb img{max-width:100%;max-height:100%;border-radius:10px}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:1px solid #39434d;background:#161b21;color:#fff;font-size:22px;cursor:pointer}
+#lb .x{top:10px;inset-inline-end:12px}#lb .p{inset-inline-start:12px;top:50%}#lb .n{inset-inline-end:12px;top:50%}
+#lb .c{position:absolute;bottom:12px;left:0;right:0;text-align:center;color:#c7cfd6;font-size:14px;padding-inline:16px}
+.egrid{display:grid;grid-template-columns:minmax(0,.6fr) minmax(0,1.4fr);gap:clamp(18px,3vw,36px);margin-top:22px;align-items:center}
+@media(max-width:760px){.egrid{grid-template-columns:minmax(0,1fr)}}
+.r2{text-align:center}.r2 p{color:var(--sl);font-size:14px;margin-top:10px}
+.ring{--v:0;width:160px;aspect-ratio:1;margin:auto;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--y2) calc(var(--v)*1%),var(--ln) 0)}
+.ring b{display:grid;place-items:center;width:124px;aspect-ratio:1;border-radius:50%;background:var(--card);font-size:22px;font-weight:800}
+.edl{margin:0;display:grid;grid-template-columns:7em minmax(0,1fr);gap:10px 16px}.edl dt{font-weight:800}.edl dd{margin:0;color:var(--sl)}
+@media(max-width:520px){.edl{grid-template-columns:minmax(0,1fr);gap:2px}.edl dd{margin-bottom:10px}}
+.pj .pcard+.pcard{margin-top:22px}
 .plinks{display:flex;flex-wrap:wrap;gap:16px;margin-top:18px}.plinks a{color:var(--y2);font-weight:700;text-decoration:none}.plinks a:hover{text-decoration:underline}
 html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark){html:not([data-theme=light]) .plinks a{color:var(--y)}}
 .bars .row{display:grid;grid-template-columns:minmax(0,10em) minmax(0,1fr) 5em;gap:10px;align-items:center;margin-top:10px;font-size:14px}
@@ -165,8 +198,9 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
 <section class="band pj" id="project">
   <div class="wrap">
     <h2 class="rv"><span class="en">Project</span><span class="ar">المشروع</span></h2>
-    <p class="lead rv"><span class="en">The problem, the method and the results, plus a small model you can try yourself.</span><span class="ar">المشكلة والطريقة والنتائج، ومعها نموذج صغير تقدر تجربه بنفسك.</span></p>
-    <article class="pcard rv">
+    <p class="lead rv"><span class="en">The problem, the method and the results, plus small models you can try yourself.</span><span class="ar">المشكلة والطريقة والنتائج، ومعها نماذج صغيرة تقدر تجربها بنفسك.</span></p>
+    <div class="ppills rv"><a href="#p-masar">MASAR · <span class="en">traffic forecasting</span><span class="ar">توقّع المرور</span></a><a href="#p-energy"><span class="en">Energy data · MATLAB</span><span class="ar">بيانات الطاقة · MATLAB</span></a></div>
+    <article class="pcard rv" id="p-masar">
       <span class="ptag"><span class="en">Graduation project · 2026</span><span class="ar">مشروع التخرج · 2026</span></span>
       <h3><span class="en">MASAR · Hourly traffic forecasting and road network simulation</span><span class="ar">مسار · توقّع حركة المرور ساعة بساعة ومحاكاة شبكة الطرق</span></h3>
       <p class="psub"><span class="en">Jazan University · Industrial Engineering · Team of 3</span><span class="ar">جامعة جازان · الهندسة الصناعية · فريق من 3</span></p>
@@ -181,6 +215,7 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
         <div class="car" id="car">
           <div class="track" id="track"></div>
           <div class="cnav"><button type="button" id="prev" aria-label="Previous">‹</button><button type="button" id="next" aria-label="Next">›</button><div class="dots" id="dots"></div></div>
+          <div class="thumbs" id="thumbs"></div>
         </div>
         <div>
           <div class="tabs" role="tablist" id="ptabs">
@@ -218,7 +253,8 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
             <p class="note"><span class="en">Error index: seasonal-naive benchmark = 100. The model was built on open I-94 data; applying it to Jazan needs local hourly traffic counts and recalibration.</span><span class="ar">مؤشر الخطأ: النموذج المرجعي = 100. النموذج مبني على بيانات I-94 المفتوحة، وتطبيقه على جازان يحتاج عدًّا مروريًا ساعيًا محليًا وإعادة معايرة.</span></p>
           </div>
           <div class="tp" role="tabpanel" id="t-try" hidden>
-            <div class="lab">
+            <div class="seg" id="trySeg"><button type="button" class="on" data-k="q"><span class="en">Incident queue</span><span class="ar">طابور الحادث</span></button><button type="button" data-k="r"><span class="en">Reroute network</span><span class="ar">تغيير المسار</span></button></div>
+            <div class="lab" id="try-q">
               <h4><span class="en">Scenario lab: what an incident does to one road segment</span><span class="ar">مختبر السيناريو: وش يسوي الحادث في مقطع طريق واحد</span></h4>
               <p class="note" style="margin-top:6px"><span class="en">Starts from the MASAR example: an incident cuts a King Fahd Road segment from 2,340 to 585 vehicles/hour. Set the demand and the incident length and watch the queue.</span><span class="ar">يبدأ من مثال «مسار»: حادث يخفّض سعة مقطع على طريق الملك فهد من 2,340 إلى 585 مركبة/ساعة. حدّد الطلب ومدة الحادث وشوف الطابور.</span></p>
               <div class="presets" id="qpre"></div>
@@ -236,6 +272,18 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
               <p class="note"><span class="en">Simplified single-segment queue model (normal capacity 2,340 veh/h) for illustration. The MASAR platform simulates the whole network.</span><span class="ar">نموذج طابور مبسّط لمقطع واحد (السعة العادية 2,340 مركبة/ساعة) للتوضيح. منصة «مسار» تحاكي الشبكة كاملة.</span></p>
               <button class="btn" type="button" id="qreset" style="margin-top:12px;min-height:40px;font-size:14px"><span class="en">Reset to the MASAR example</span><span class="ar">رجّع مثال «مسار»</span></button>
             </div>
+            <div class="lab" id="try-r" hidden>
+              <h4><span class="en">Add an event and watch the trip from A to B reroute</span><span class="ar">أضف حدث وشوف الرحلة من A إلى B كيف تغيّر طريقها</span></h4>
+              <p class="note" style="margin-top:6px"><span class="en">Like MASAR's scenario lab, on a small toy network.</span><span class="ar">مثل مختبر السيناريوهات في «مسار»، على شبكة صغيرة تجريبية.</span></p>
+              <div class="presets" id="netTog">
+                <button type="button" aria-pressed="false" data-e="rain"><span class="en">Rain</span><span class="ar">أمطار</span></button>
+                <button type="button" aria-pressed="false" data-e="inc"><span class="en">Incident</span><span class="ar">حادث</span></button>
+                <button type="button" aria-pressed="false" data-e="clo"><span class="en">Closure</span><span class="ar">إغلاق</span></button>
+              </div>
+              <svg class="net" id="net" viewBox="0 0 520 300" role="img" aria-label="Toy road network"></svg>
+              <div class="outs"><div><strong id="nT"></strong><span class="en">trip time (min)</span><span class="ar">زمن الرحلة (دقيقة)</span></div><div><strong id="nD"></strong><span class="en">vs a normal day</span><span class="ar">مقارنة باليوم العادي</span></div><div><strong id="nS"></strong><span class="en">segments on route</span><span class="ar">مقطع في المسار</span></div></div>
+              <p class="note"><span class="en">Toy network for demonstration. The real platform runs on 1,775 nodes.</span><span class="ar">شبكة تجريبية للتوضيح. المنصة الحقيقية تشتغل على 1,775 عقدة.</span></p>
+            </div>
           </div>
           <div class="plinks">
             <a href="https://ibra5354.github.io/masar/" target="_blank" rel="noopener"><span class="en">Project page ↗</span><span class="ar">صفحة المشروع ↗</span></a>
@@ -243,6 +291,20 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
           </div>
         </div>
       </div>
+    </article>
+    <article class="pcard rv" id="p-energy">
+      <span class="ptag"><span class="en">Data analysis project</span><span class="ar">مشروع تحليل بيانات</span></span>
+      <h3><span class="en">Energy data analysis · MATLAB</span><span class="ar">تحليل بيانات الطاقة · MATLAB</span></h3>
+      <p class="psub"><span class="en">Predictive regression model and hypothesis testing</span><span class="ar">نموذج انحدار تنبؤي واختبارات فرضيات</span></p>
+      <div class="egrid">
+        <div class="r2"><div class="ring" style="--v:96"><b dir="ltr">R² 0.96</b></div><p><span class="en">of the variation in energy consumption explained by the model</span><span class="ar">من التغيّر في استهلاك الطاقة يفسّره النموذج</span></p></div>
+        <dl class="edl">
+          <dt><span class="en">Question</span><span class="ar">السؤال</span></dt><dd><span class="en">How does energy consumption differ between building types, and can it be predicted from the data?</span><span class="ar">كيف يختلف استهلاك الطاقة بين أنواع المنشآت، وهل نقدر نتنبأ فيه من البيانات؟</span></dd>
+          <dt><span class="en">Method</span><span class="ar">الطريقة</span></dt><dd><span class="en">A multiple linear regression model in MATLAB, plus statistical hypothesis tests comparing consumption patterns across building types.</span><span class="ar">نموذج انحدار خطي متعدد في MATLAB، واختبارات فرضيات إحصائية تقارن أنماط الاستهلاك بين أنواع المنشآت.</span></dd>
+          <dt><span class="en">Result</span><span class="ar">النتيجة</span></dt><dd><span class="en">The predictive model reached R² = 0.96.</span><span class="ar">النموذج التنبؤي وصل إلى R² = 0.96.</span></dd>
+        </dl>
+      </div>
+      <div class="chips"><span>MATLAB</span><span><span class="en">Multiple linear regression</span><span class="ar">الانحدار الخطي المتعدد</span></span><span><span class="en">Hypothesis testing</span><span class="ar">اختبار الفرضيات</span></span><span><span class="en">Energy efficiency</span><span class="ar">كفاءة الطاقة</span></span></div>
     </article>
   </div>
 </section>
@@ -261,7 +323,21 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
 .pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.pills>span{border:1px solid #39434d;border-radius:999px;padding:4px 12px;font-size:14px;font-weight:700}.pills>span.y{border-color:#6b5a1a;color:var(--y)}
 .rot{margin-top:18px;color:var(--mt);font-size:14px}
 .rotg{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.rotg>span{background:#1f262e;border-radius:8px;padding:5px 10px;font-size:13.5px;font-weight:600;color:#dfe5ea}
-.xmill{margin-top:20px;background:#12171c;border-radius:16px;padding:8px}.xmill svg{display:block;width:100%;height:auto;direction:ltr}
+.line{margin-top:26px}
+.mill{border-radius:18px;background:linear-gradient(#1a2027,#141a20);border:1px solid #262d35;overflow-x:auto;scrollbar-width:thin}
+.mill svg{display:block;width:100%;height:auto;min-width:820px;direction:ltr}
+.swipe{display:none;font-size:13px;color:var(--mt);margin:8px 0 0}@media(max-width:860px){.swipe{display:block}}
+.mill .st{cursor:pointer;outline:none}.mill .st .ring{fill:none;stroke:#39434d;stroke-width:2;transition:stroke .3s}
+.mill .st.hot .ring{stroke:var(--y)}.mill .st.pin .ring{stroke:#fff;stroke-width:3}.mill .st:focus-visible .ring{stroke:var(--y);stroke-width:4}
+.mill .st text.lb{fill:#c7cfd6;font:700 15px Manrope,sans-serif;transition:fill .3s}html[lang=ar] .mill .st text.lb{font-family:"IBM Plex Sans Arabic",sans-serif}
+.mill .st.hot text.lb,.mill .st.pin text.lb{fill:#fff}
+.minfo{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;margin-top:14px;background:var(--p);border:1px solid #262d35;border-radius:16px;padding:18px 20px;min-height:130px}
+.minfo .no{font-size:44px;font-weight:800;line-height:1;color:var(--y)}
+.minfo h3{font-size:22px;color:#fff;margin-bottom:6px}.minfo p{color:#c7cfd6}
+.minfo ul{margin:8px 0 0;padding-inline-start:18px;color:#c7cfd6}.minfo li{margin-bottom:4px}
+.minfo .go{display:inline-flex;align-items:center;min-height:44px;color:var(--y);font-weight:700;text-decoration:none}
+.line .presets button{background:#12171c;border-color:#39434d;color:#eef1f4}
+.xmill{display:none}
 .xmill figcaption{font-size:13px;color:var(--mt);padding:4px 8px}
 @keyframes mill{0%{transform:translateX(-150px)}100%{transform:translateX(0)}}@keyframes spin{to{transform:rotate(360deg)}}
 .billet{animation:mill 3.6s linear infinite}.rl{transform-box:fill-box;transform-origin:center;animation:spin 1.2s linear infinite}.rl.b{animation-direction:reverse}
@@ -280,89 +356,39 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
 .calc .outs div{background:#12171c;border-color:#262d35}.calc .outs span{color:var(--mt)}
 .tgt{margin-top:14px}.tgt .tr{position:relative;height:16px;background:#262d35;border-radius:99px;overflow:hidden}.tgt .tr i{display:block;height:100%;background:var(--y);border-radius:99px;transition:width .4s}
 .tgt .tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:#fff;text-decoration:none}
+.calc .seg button{background:transparent;color:#cfd6dc;border-color:#39434d}.calc .seg button.on{background:var(--y);color:var(--dk);border-color:var(--y)}
 .tgt p{color:var(--mt);font-size:14px;margin-top:8px}.calc .note{color:var(--mt)}
 .calc .presets button{background:#12171c;border-color:#39434d;color:#eef1f4}.calc .presets button.on{background:var(--y);color:var(--dk);border-color:var(--y)}
 </style>
 <section class="band xp" id="experience">
   <div class="wrap">
     <h2 class="rv"><span class="en">Experience</span><span class="ar">الخبرة</span></h2>
-    <p class="lead rv"><span class="en">Eight-week CO-OP rotation across six integrated operations. Tap a result to see what I did.</span><span class="ar">تدريب تعاوني 8 أسابيع متنقل بين 6 أقسام تشغيلية مترابطة. اضغط على أي نتيجة وشوف وش سويت.</span></p>
+    <p class="lead rv"><span class="en">Eight-week CO-OP rotation across six integrated operations at Solb Steel. Follow the billet down the line, or tap any station to see what I did there.</span><span class="ar">تدريب تعاوني 8 أسابيع في صلب ستيل، متنقل بين 6 أقسام تشغيلية مترابطة. تابع البليت وهو يمشي على الخط، أو اضغط على أي محطة وشوف وش سويت فيها.</span></p>
+    <div class="line rv" id="line">
+      <div class="mill"><svg id="millSvg" viewBox="0 0 1200 250" role="group" aria-label="Plant rotation stations"></svg></div>
+      <p class="swipe"><span class="en">Swipe the line sideways to see all 6 stations.</span><span class="ar">اسحب الخط يمين ويسار عشان تشوف المحطات الست.</span></p>
+      <div class="minfo" id="minfo" aria-live="polite"></div>
+      <div class="presets" style="margin-bottom:0"><button type="button" id="millPlay"></button><button type="button" id="millTour"></button></div>
+    </div>
     <div class="xbox rv">
       <div>
         <div class="role"><span class="en">CO-OP Industrial Engineering Trainee</span><span class="ar">متدرب هندسة صناعية (تدريب تعاوني)</span></div>
         <div class="co"><div class="logo"><img src="assets/solb-logo.png" alt="Solb Steel logo" width="60" height="60"></div><div><b><span class="en">Solb Steel Company</span><span class="ar">شركة صلب ستيل</span></b><span><span class="en">Jazan Industrial City, Saudi Arabia</span><span class="ar">مدينة جازان الصناعية</span></span></div></div>
-        <div class="tl"><div class="d"><span dir="ltr">06/2026</span><span dir="ltr">08/2026</span></div><div class="bar" id="weeks"></div></div>
+        <div class="tl"><div class="d"><span><span class="en">21 Jun 2026</span><span class="ar">21 يونيو 2026</span></span><span><span class="en">13 Aug 2026</span><span class="ar">13 أغسطس 2026</span></span></div><div class="bar" id="weeks"></div></div>
         <div class="pills"><span class="y"><span class="en">8 weeks</span><span class="ar">8 أسابيع</span></span><span><span class="en">6 operations</span><span class="ar">6 أقسام</span></span><span>SAP MII</span></div>
+        <button class="btn" type="button" data-cert="coop" style="margin-top:16px;color:#eef1f4;min-height:42px;font-size:15px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span class="en">View training certificate</span><span class="ar">عرض شهادة التدريب</span></button>
         <p class="rot"><span class="en">Rotation</span><span class="ar">الأقسام اللي تدربت فيها</span></p>
         <div class="rotg" id="rotg"></div>
-        <figure class="xmill" style="margin-inline:0;margin-bottom:0"><svg viewBox="0 0 560 380" role="img" aria-label="Rolling mill: a glowing billet leaves the reheating furnace, passes through roll stands and comes out as rebar">
-        <defs>
-          <linearGradient id="m-hot" x1="0" x2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#ff5a1f"/></linearGradient>
-          <linearGradient id="m-glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a2b"/><stop offset="1" stop-color="#ffd84a"/></linearGradient>
-          <linearGradient id="m-steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7884"/><stop offset="1" stop-color="#3b454f"/></linearGradient>
-          <clipPath id="m-track"><rect x="150" y="0" width="410" height="380"/></clipPath>
-        </defs>
-        <rect x="0" y="0" width="560" height="380" rx="14" fill="#161b21"/>
-        <rect x="0" y="40" width="560" height="200" fill="#1c232a"/>
-        <g fill="#232b33"><rect x="40" y="40" width="10" height="200"/><rect x="250" y="40" width="10" height="200"/><rect x="460" y="40" width="10" height="200"/></g>
-        <rect x="0" y="300" width="560" height="80" fill="#12161b"/>
-        <rect x="0" y="298" width="560" height="4" fill="#2b343d"/>
-        <!-- furnace -->
-        <rect x="72" y="70" width="26" height="70" fill="#2f3840"/>
-        <rect x="20" y="130" width="138" height="168" rx="6" fill="url(#m-steel)"/>
-        <rect x="20" y="130" width="138" height="12" rx="4" fill="#7d8a96"/>
-        <rect x="120" y="248" width="38" height="42" rx="4" fill="url(#m-glow)"/>
-        <rect x="34" y="160" width="70" height="8" rx="4" fill="#2b333b"/><rect x="34" y="178" width="70" height="8" rx="4" fill="#2b333b"/>
-        <text x="89" y="122" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="en">Reheating furnace</text>
-        <text x="89" y="122" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="ar">فرن إعادة التسخين</text>
-        <!-- roller table -->
-        <g fill="#4a5560"><circle cx="170" cy="294" r="5"/><circle cx="200" cy="294" r="5"/><circle cx="230" cy="294" r="5"/><circle cx="300" cy="294" r="5"/><circle cx="380" cy="294" r="5"/><circle cx="460" cy="294" r="5"/><circle cx="490" cy="294" r="5"/><circle cx="520" cy="294" r="5"/></g>
-        <!-- moving steel -->
-        <g clip-path="url(#m-track)">
-          <g class="billet">
-            <rect x="160" y="276" width="92" height="14" rx="2" fill="url(#m-hot)"/>
-            <rect x="252" y="279" width="80" height="9" rx="2" fill="#ff7a2b"/>
-            <rect x="332" y="281" width="80" height="6" rx="2" fill="#ff8f3a"/>
-            <rect x="412" y="282" width="300" height="4" rx="2" fill="#ffa64d"/>
-            <rect x="10" y="276" width="92" height="14" rx="2" fill="url(#m-hot)"/>
-          </g>
-        </g>
-        <!-- roll stands -->
-        <g>
-          <rect x="268" y="214" width="44" height="86" rx="4" fill="url(#m-steel)"/>
-          <circle class="rl" cx="290" cy="262" r="15" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="6 5"/>
-          <circle class="rl b" cx="290" cy="304" r="13" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="6 5"/>
-          <rect x="348" y="222" width="40" height="78" rx="4" fill="url(#m-steel)"/>
-          <circle class="rl" cx="368" cy="266" r="13" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="5 5"/>
-          <circle class="rl b" cx="368" cy="302" r="11" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="5 5"/>
-          <rect x="426" y="230" width="36" height="70" rx="4" fill="url(#m-steel)"/>
-          <circle class="rl" cx="444" cy="270" r="11" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="4 4"/>
-          <circle class="rl b" cx="444" cy="300" r="9" fill="#8a97a3" stroke="#2b333b" stroke-width="3" stroke-dasharray="4 4"/>
-        </g>
-        <text x="365" y="204" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="en">Roll stands</text>
-        <text x="365" y="204" fill="#eef1f4" font-size="14" font-weight="700" text-anchor="middle" class="ar">وحدات الدرفلة</text>
-        <text x="205" y="268" fill="#ffd84a" font-size="13" font-weight="700" text-anchor="middle" class="en">Billet</text>
-        <text x="205" y="268" fill="#ffd84a" font-size="13" font-weight="700" text-anchor="middle" class="ar">البليت</text>
-        <!-- rebar bundle -->
-        <g stroke="#9ba7b2" stroke-width="5" stroke-linecap="round"><line x1="430" y1="340" x2="545" y2="340"/><line x1="430" y1="350" x2="545" y2="350"/><line x1="430" y1="360" x2="545" y2="360"/></g>
-        <g stroke="#56616b" stroke-width="1.5"><path d="M440 337v6M455 337v6M470 337v6M485 337v6M500 337v6M515 337v6M530 337v6M440 347v6M455 347v6M470 347v6M485 347v6M500 347v6M515 347v6M530 347v6M440 357v6M455 357v6M470 357v6M485 357v6M500 357v6M515 357v6M530 357v6"/></g>
-        <text x="420" y="355" fill="#eef1f4" font-size="13" font-weight="700" text-anchor="end" class="en">D10 · D14 rebar, WR11 wire rod</text>
-        <text x="420" y="355" fill="#eef1f4" font-size="13" font-weight="700" text-anchor="end" class="ar">حديد تسليح D10 · D14 وسلك WR11</text>
-        <!-- figures tag -->
-        <rect x="318" y="62" width="222" height="96" rx="12" fill="#ffd84a"/>
-        <text x="334" y="96" fill="#101418" font-size="26" font-weight="800" class="en">72 s cycle</text>
-        <text x="524" y="96" fill="#101418" font-size="24" font-weight="800" text-anchor="end" class="ar">دورة 72 ثانية</text>
-        <text x="334" y="120" fill="#101418" font-size="13" font-weight="600" class="en">billet-to-bar · 5 s gap</text>
-        <text x="524" y="120" fill="#101418" font-size="13" font-weight="600" text-anchor="end" class="ar">من البليت للقضيب · فجوة 5 ث</text>
-        <text x="334" y="142" fill="#101418" font-size="13" font-weight="600" class="en">toward ~75 T/H target</text>
-        <text x="524" y="142" fill="#101418" font-size="13" font-weight="600" text-anchor="end" class="ar">نحو هدف ~75 طن/ساعة</text>
-      </svg><figcaption><span class="en">Rolling mill line I studied at Solb Steel</span><span class="ar">خط الدرفلة اللي درسته في صلب ستيل</span></figcaption></figure>
+        
       </div>
       <div class="xres" id="xres"></div>
     </div>
     <div class="calc rv" id="calc">
-      <h3><span class="en">Try it: rolling mill throughput calculator</span><span class="ar">جرّبها: حاسبة إنتاجية خط الدرفلة</span></h3>
+      <h3><span class="en">Try the line models</span><span class="ar">جرّب نماذج الخط</span></h3>
+      <div class="seg" id="labSeg" style="margin-top:14px"><button type="button" class="on" data-lab="tp"><span class="en">Throughput vs ~75 T/H</span><span class="ar">الإنتاجية مقابل ~75 طن/ساعة</span></button><button type="button" data-lab="dt"><span class="en">Downtime in tons</span><span class="ar">التوقف بالأطنان</span></button></div>
+      <div id="lab-tp">
       <p class="note" style="margin-top:6px"><span class="en">Uses the cycle I assessed: 72 s billet-to-bar plus a 5 s gap, against the ~75 T/H target. Change the inputs and see how far the line is from target.</span><span class="ar">مبنية على الدورة اللي قيّمتها: 72 ثانية من البليت للقضيب وفجوة 5 ثواني، مقابل هدف ~75 طن/ساعة. غيّر المدخلات وشوف كم يبعد الخط عن الهدف.</span></p>
+      <div class="presets" id="gapm"><button type="button" data-g="out" class="on"><span class="en">Gap after the 72 s (77 s per billet)</span><span class="ar">الفجوة بعد الـ72 ث (77 ث للبليت)</span></button><button type="button" data-g="in"><span class="en">Gap inside the 72 s</span><span class="ar">الفجوة داخل الـ72 ث</span></button></div>
       <div class="presets" id="mpre"></div>
       <div class="sl">
         <label for="mc"><span class="en">Cycle time (s)</span><span class="ar">زمن الدورة (ث)</span> <b id="mcv"></b><input type="range" id="mc" min="40" max="120" step="1" value="72"></label>
@@ -376,7 +402,22 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
         <div><strong id="mo3"></strong><span class="en">billet mass for 75 T/H</span><span class="ar">الوزن المطلوب لـ 75 طن/ساعة</span></div>
       </div>
       <div class="tgt"><div class="tr"><i id="mbar"></i><u id="mtgt"></u></div><p id="mmsg"></p></div>
-      <p class="note"><span class="en">Calculator for illustration. Billet mass and availability are your inputs, not plant data.</span><span class="ar">حاسبة للتوضيح. وزن البليت والجاهزية مدخلات منك، مو بيانات المصنع.</span></p>
+      <p class="note"><span class="en">Calculator for illustration, with two readings of the 5 s gap. Billet mass and availability are your inputs, not plant data.</span><span class="ar">حاسبة للتوضيح، فيها قراءتين لفجوة الـ5 ثواني. وزن البليت والجاهزية مدخلات منك، مو بيانات المصنع.</span></p>
+      </div>
+      <div id="lab-dt" hidden>
+        <p class="note" style="margin-top:0"><span class="en">What would cutting part of the 2,140 minutes of downtime give back? Pick a running rate and a share to remove.</span><span class="ar">وش نسترجع لو قللنا جزء من الـ2,140 دقيقة توقف؟ اختر معدل التشغيل والنسبة اللي نقضي عليها.</span></p>
+        <div class="sl">
+          <label for="dr"><span class="en">Line rate while running (T/H)</span><span class="ar">معدل الخط أثناء التشغيل (طن/ساعة)</span> <b id="drv"></b><input type="range" id="dr" min="30" max="100" step="1" value="75"></label>
+          <label for="dp"><span class="en">Share of downtime removed (%)</span><span class="ar">نسبة التوقف اللي نقضي عليها (%)</span> <b id="dpv"></b><input type="range" id="dp" min="0" max="100" step="5" value="25"></label>
+        </div>
+        <div class="outs">
+          <div><strong>2,140</strong><span class="en">minutes evaluated</span><span class="ar">دقيقة تم تقييمها</span></div>
+          <div><strong id="do1"></strong><span class="en">tons not rolled at this rate</span><span class="ar">طن ما انتج بهذا المعدل</span></div>
+          <div><strong id="do2"></strong><span class="en">tons given back</span><span class="ar">طن نسترجعها</span></div>
+        </div>
+        <div class="tgt"><div class="tr"><i id="dbar"></i></div><p id="dmsg"></p></div>
+        <p class="note"><span class="en">2,140 min (~35.7 h) is the downtime I sorted into mechanical, electrical, quality and disruption. Tons are an estimate at the rate you pick.</span><span class="ar">2,140 دقيقة (~35.7 ساعة) هي التوقفات اللي صنفتها: ميكانيكي، كهربائي، جودة، تعطّل. الأطنان تقدير حسب المعدل اللي تختاره.</span></p>
+      </div>
     </div>
   </div>
 </section>
@@ -405,8 +446,7 @@ html[data-theme=dark] .plinks a{color:var(--y)}@media(prefers-color-scheme:dark)
       <div>
         <h3><span class="en">Methods</span><span class="ar">المنهجيات</span></h3><div class="sks" id="skm"></div>
         <h3><span class="en">Software</span><span class="ar">البرامج</span></h3><div class="sks" id="sks"></div>
-        <h3><span class="en">Soft skills</span><span class="ar">مهارات شخصية</span></h3>
-        <div class="soft" id="soft"></div>
+        <h3><span class="en">How I work</span><span class="ar">طريقة شغلي</span></h3><div class="sks" id="skw"></div>
       </div>
       <div class="skp" id="skp" aria-live="polite"></div>
     </div>
@@ -507,6 +547,7 @@ html[data-theme=dark] .cert em{color:var(--y)}@media(prefers-color-scheme:dark){
 .ct .cline{justify-content:center}
 footer{background:#0b0e11;color:var(--mt);font-size:14px;padding:22px max(5vw,16px);text-align:center}
 #toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,200%);visibility:hidden;background:var(--y);color:var(--dk);font-weight:800;border-radius:12px;padding:12px 20px;z-index:50;transition:transform .3s}
+#top2{position:fixed;inset-inline-end:18px;bottom:18px;width:48px;height:48px;border-radius:50%;border:0;background:var(--y);color:var(--dk);font-size:20px;font-weight:800;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .3s;z-index:30}#top2.on{opacity:1;pointer-events:auto}
 #toast.on{transform:translate(-50%,0);visibility:visible}
 dialog{border:0;border-radius:22px;padding:0;max-width:min(680px,calc(100vw - 32px));width:100%;background:var(--card);color:var(--ink)}
 dialog::backdrop{background:rgba(5,8,10,.7);backdrop-filter:blur(3px)}
@@ -525,6 +566,7 @@ dialog::backdrop{background:rgba(5,8,10,.7);backdrop-filter:blur(3px)}
     <a class="mail rv" href="mailto:alezi.ibra@gmail.com">alezi.ibra@gmail.com</a>
     <div class="acts rv">
       <button class="btn pri" type="button" data-copy><span class="en">Copy email</span><span class="ar">نسخ الإيميل</span></button>
+      <button class="btn" type="button" data-copy="+966535499201"><span class="en">Copy phone</span><span class="ar">نسخ الرقم</span></button>
       <a class="btn" href="assets/Ibrahim_Alezi_CV.pdf" download="Ibrahim_Alezi_CV.pdf"><span class="en">Download CV</span><span class="ar">تحميل السيرة الذاتية</span></a>
       <a class="btn" href="https://www.linkedin.com/in/ibrahimalezi" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://wa.me/966535499201" target="_blank" rel="noopener">WhatsApp</a>
@@ -534,6 +576,8 @@ dialog::backdrop{background:rgba(5,8,10,.7);backdrop-filter:blur(3px)}
 </section>
 <footer>© 2027 Ibrahim Alezi · <span class="en">Industrial Engineering</span><span class="ar">الهندسة الصناعية</span></footer>
 <div id="toast" role="status" aria-live="polite"></div>
+<button type="button" id="top2" aria-label="Back to top">↑</button>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><button type="button" class="x" aria-label="Close">×</button><button type="button" class="p" aria-label="Previous">‹</button><img alt=""><button type="button" class="n" aria-label="Next">›</button><div class="c"></div></div>
 <dialog id="dlg"><div class="dlg" id="dlgc"></div></dialog>
 
 <script>
@@ -545,18 +589,21 @@ const fmt=(n,d=0)=>Number(n).toLocaleString('en-US',{minimumFractionDigits:d,max
 
 /* ---------- data ---------- */
 const certs=[
- {id:'ssgb',n:'Six Sigma Green Belt Specialization',s:'Six Sigma Green Belt',iss:['Kennesaw State University','جامعة كينيسو الحكومية'],d:['Sep 2026','سبتمبر 2026'],y:'2026',hero:1,sk:['lss','qa']},
- {id:'sap',n:'SAP Professional Fundamentals',s:'SAP Professional Fundamentals',iss:['SAP · via Coursera','SAP عبر Coursera'],d:['Oct 2026','أكتوبر 2026'],y:'2026',hero:1,sk:['sap']},
- {id:'xl',n:'Microsoft Excel Professional Certificate',s:'Microsoft Excel Professional',iss:['Microsoft','Microsoft'],d:['Sep 2026','سبتمبر 2026'],y:'2026',hero:1,sk:['excel','data']},
- {id:'tqm',n:'TQM Excellence: Lean Six Sigma & Quality Systems Specialization',s:'TQM Excellence',iss:['EDUCBA','EDUCBA'],d:['Sep 2026','سبتمبر 2026'],y:'2026',sk:['lss','qa']},
- {id:'bc',n:'Business Continuity',s:'Business Continuity',iss:['Project Management Institute (PMI)','معهد إدارة المشاريع (PMI)'],d:['May 2025','مايو 2025'],y:'2025',sk:['bc']}
+ {id:'ssgb',n:'Six Sigma Green Belt Specialization',s:'Six Sigma Green Belt',iss:['Kennesaw State University · via Coursera','جامعة كينيسو الحكومية · عبر Coursera'],d:['Sep 2026','سبتمبر 2026'],y:'2026',hero:1,sk:['lss','qa'],img:'assets/certs/ssgb.jpg',cid:'YRAC8J29QV39',url:'https://coursera.org/verify/specialization/YRAC8J29QV39',w:['Covers advanced process improvement, the DMAIC method, root cause analysis and quality management standards.','تغطي التحسين المتقدم للعمليات، ومنهجية DMAIC، وتحليل الأسباب الجذرية، ومعايير إدارة الجودة.']},
+ {id:'sap',n:'SAP Professional Fundamentals',s:'SAP Professional Fundamentals',iss:['SAP · via Coursera','SAP عبر Coursera'],d:['Oct 2026','أكتوبر 2026'],y:'2026',hero:1,sk:['sap','sc'],img:'assets/certs/sap.jpg',cid:'BHC0YRZQPQ36',url:'https://coursera.org/verify/BHC0YRZQPQ36',w:['SAP S/4HANA and ERP fundamentals, business process integration across supply chain and operations, functional and technical consultant roles, and value stream mapping for process optimization.','أساسيات SAP S/4HANA وأنظمة ERP، وربط العمليات بين سلاسل الإمداد والتشغيل، وأدوار المستشار الوظيفي والتقني، وخرائط تدفق القيمة لتحسين العمليات.']},
+ {id:'xl',n:'Microsoft Excel Professional Certificate',s:'Microsoft Excel Professional',iss:['Microsoft · via Coursera','Microsoft · عبر Coursera'],d:['Sep 2026','سبتمبر 2026'],y:'2026',hero:1,sk:['excel','data'],img:'assets/certs/excel.jpg',cid:'9RGXML9HMLO2',url:'https://coursera.org/verify/professional-cert/9RGXML9HMLO2',w:['Four courses on advanced data analysis, data cleaning, dashboards and visualization, and automation with Excel Copilot and VBA.','أربع دورات في تحليل البيانات المتقدم وتنظيف البيانات ولوحات المؤشرات والتصوير البياني، والأتمتة باستخدام Excel Copilot وVBA.']},
+ {id:'tqm',n:'TQM Excellence: Lean Six Sigma & Quality Systems Specialization',s:'TQM Excellence',iss:['EDUCBA · via Coursera','EDUCBA · عبر Coursera'],d:['Sep 2026','سبتمبر 2026'],y:'2026',sk:['lss','qa'],img:'assets/certs/tqm.jpg',cid:'KGEJOY4D1QH2',url:'https://coursera.org/verify/specialization/KGEJOY4D1QH2',w:['Total Quality Management and Lean Six Sigma, including DMAIC, Statistical Process Control (SPC), PDCA, Kaizen and defect reduction.','إدارة الجودة الشاملة ولين سيكس سيجما، ومنها DMAIC وضبط العمليات إحصائيًا (SPC) وPDCA وكايزن وتقليل العيوب.']},
+ {id:'bc',n:'Business Continuity',s:'Business Continuity',iss:['Project Management Institute (PMI)','معهد إدارة المشاريع (PMI)'],d:['May 2025','مايو 2025'],y:'2025',sk:['bc'],img:'assets/certs/bc.jpg',w:['Certificate of course completion.','شهادة إتمام دورة.']},
+ {id:'coop',list:0,n:'Cooperative Training Program · Certificate of Completion',s:'Solb Steel CO-OP',iss:['Solb Steel Company','شركة صلب ستيل'],d:['21 Jun – 13 Aug 2026','21 يونيو – 13 أغسطس 2026'],y:'2026',sk:['po','qa','sc'],img:'assets/certs/coop.jpg',w:['Completion of the Cooperative Training Program at Solb Steel.','إتمام برنامج التدريب التعاوني في شركة صلب ستيل.']}
 ];
+const LC=certs.filter(c=>c.list!==0);
 const dm=[["D","Define","التعريف","Problem, goal, KPI","المشكلة والهدف والمؤشر"],["M","Measure","القياس","Data and baseline","البيانات وخط الأساس"],["A","Analyze","التحليل","Root causes","الأسباب الجذرية"],["I","Improve","التحسين","Test the fix","تجربة الحل"],["C","Control","التحكم","Keep the gain","تثبيت النتيجة"]];
 const slides=[
  {v:'assets/masar/masar-film.mp4',p:'assets/masar/poster.webp',c:['The project in 36 seconds','ملخص المشروع في 36 ثانية']},
  {i:'assets/masar/ops.webp',c:['Operations room: live simulation clock, average trip time and vehicles waiting','غرفة العمليات: ساعة محاكاة حيّة ومتوسط زمن الرحلة وعدد المنتظرين']},
  {i:'assets/masar/map.webp',c:['Jazan road network, segment by segment, coloured by speed','شبكة طرق جازان مقطعًا مقطعًا، ملوّنة حسب السرعة']},
  {i:'assets/masar/scn-maps.webp',c:['Scenario lab: baseline and scenario side by side at the same moment','مختبر السيناريوهات: المرجع والسيناريو جنب بعض في نفس اللحظة']},
+ {i:'assets/masar/scn-table.webp',c:['Scenario lab: one King Fahd Road segment, baseline against scenario','مختبر السيناريوهات: مقطع على طريق الملك فهد، المرجع مقابل السيناريو']},
  {i:'assets/masar/lab.webp',c:['Analytics lab: upload hourly traffic data (CSV or XLSX), check it and view the forecast','المختبر التحليلي: ارفع بيانات مرور ساعية (CSV أو XLSX) وافحصها واستعرض التنبؤ']},
  {i:'assets/masar/method.webp',c:['Methods and sources: every number has a calculation, every assumption is stated','المنهجية والمصادر: كل رقم له حساب، وكل افتراض معلن']}
 ];
@@ -567,12 +614,15 @@ const xr=[
  {n:72,u:['s cycle','ث دورة'],h:['Rolling mill cycle assessed','زمن دورة الدرفلة'],d:[`Assessed the billet-to-bar cycle and line-speed constraints to support throughput toward the ~75 T/H target. Try the calculator below.<div class="cyc"><span style="flex:72">72 s billet-to-bar</span><span class="g" style="flex:9">5 s</span></div>`,`قيّمت زمن الدورة من البليت للقضيب وقيود سرعة الخط لدعم رفع الإنتاجية نحو هدف ~75 طن/ساعة. جرّب الحاسبة تحت.<div class="cyc"><span style="flex:72">72 ث من البليت للقضيب</span><span class="g" style="flex:9">5 ث</span></div>`]},
  {n:100,u:['%','%'],h:['Tested heats inspected','من الصبّات المختبرة فحصتها'],d:[`QA/QC lab inspections on every tested heat against SASO ASTM A615.<div class="flow"><span>OES chemistry</span><em>→</em><span>Tensile test</span><em>→</em><span>Bend test</span><em>→</em><span>SASO ASTM A615</span></div>`,`فحوصات مختبر الجودة على كل الصبّات المختبرة وفق SASO ASTM A615.<div class="flow"><span>تحليل كيميائي OES</span><em>←</em><span>اختبار الشد</span><em>←</em><span>اختبار الثني</span><em>←</em><span>SASO ASTM A615</span></div>`]},
  {t:'SAP MII',h:['Dispatch and warehouse tracking','تتبّع الشحن والمستودعات'],d:[`Tracked supply chain and warehouse workflows in SAP MII.<div class="flow"><span>Daily dispatch qty</span><em>→</em><span>Weighbridge tare / gross</span><em>→</em><span>Delivery note (DN)</span></div>`,`تابعت سير عمل سلاسل الإمداد والمستودعات في SAP MII.<div class="flow"><span>كميات الشحن اليومية</span><em>←</em><span>الميزان: الفارغ / الإجمالي</span><em>←</em><span>إشعار التسليم (DN)</span></div>`]},
+ {t:'KPIs',h:['KPIs from raw production logs','مؤشرات أداء من سجلات الإنتاج'],d:[`Restructured raw rolling-mill shop-floor logs into core indicators. Downtime, not line speed, turned out to be the biggest driver of day-to-day productivity swings, and resource use was normalised on billet rolled so crop losses don't skew it.<div class="flow"><span>Line productivity (T/H)</span><span>Yield (RRR)</span><span>Availability</span><span>Fuel, power, water per ton</span></div>`,`حوّلت سجلات خط الدرفلة الخام إلى مؤشرات أداء أساسية. وطلع إن التوقف، مو سرعة الخط، هو أكبر سبب لتذبذب الإنتاجية من يوم ليوم، وقست استهلاك الموارد على البليت المدرفل عشان ما تأثر عليه فواقد القص.<div class="flow"><span>إنتاجية الخط (طن/ساعة)</span><span>المردود (RRR)</span><span>الجاهزية</span><span>الوقود والكهرباء والماء لكل طن</span></div>`]},
  {n:6,u:['operations','أقسام'],h:['Rotation in 8 weeks','تدريب في 8 أسابيع'],d:[`Steelmaking, Rolling Mill, QA/QC, HSE, Supply Chain and Procurement.`,`صناعة الصلب، الدرفلة، ضبط الجودة، السلامة والصحة والبيئة، سلاسل الإمداد، المشتريات.`]}
 ];
 const U={
  proj:['#project','MASAR · graduation project','مسار · مشروع التخرج'],
  exp:['#experience','Solb Steel · CO-OP','صلب ستيل · تدريب تعاوني'],
- calc:['#calc','Rolling mill calculator','حاسبة خط الدرفلة'],
+ calc:['#calc','Line models','نماذج الخط'],
+ line:['#line','Plant line · 6 stations','خط المصنع · 6 محطات'],
+ energy:['#p-energy','Energy data · MATLAB','بيانات الطاقة · MATLAB'],
  dmaic:['#approach','How I work · DMAIC','طريقتي في الشغل · DMAIC']
 };
 const skills=[
@@ -583,33 +633,44 @@ const skills=[
  {id:'inv',g:'m',n:['Inventory management','إدارة المخزون'],d:['Warehouse and dispatch records','سجلات المستودع والشحن'],u:[['exp','Warehouse workflows in SAP MII','سير عمل المستودعات في SAP MII']]},
  {id:'sc',g:'m',n:['Supply chain','سلاسل الإمداد'],d:['Dispatch, weighbridge, delivery notes','الشحن والميزان وإشعارات التسليم'],u:[['exp','Daily dispatch, tare/gross, DN checks','الشحن اليومي والفارغ/الإجمالي وإشعارات التسليم'],['exp','Supply Chain and Procurement rotation','التدريب في سلاسل الإمداد والمشتريات']]},
  {id:'hse',g:'m',n:['Industrial safety (HSE)','السلامة الصناعية (HSE)'],d:['HSE risk management','إدارة مخاطر السلامة'],u:[['exp','HSE rotation at a steel plant','التدريب في قسم السلامة بمصنع حديد']]},
- {id:'data',g:'m',n:['Data analysis','تحليل البيانات'],d:['From raw records to findings','من السجلات الخام إلى النتائج'],u:[['proj','48,187 hourly traffic records','48,187 سجلًا مروريًا ساعيًا'],['exp','11,400+ t of billet production data','بيانات إنتاج أكثر من 11,400 طن']]},
+ {id:'data',g:'m',n:['Data analysis','تحليل البيانات'],d:['From raw records to findings','من السجلات الخام إلى النتائج'],u:[['proj','48,187 hourly traffic records','48,187 سجلًا مروريًا ساعيًا'],['energy','Energy consumption across building types','استهلاك الطاقة بين أنواع المنشآت'],['exp','11,400+ t of billet production data','بيانات إنتاج أكثر من 11,400 طن']]},
  {id:'fc',g:'m',n:['Forecasting (SARIMA)','التنبؤ (SARIMA)'],d:['Seasonal time-series models','نماذج السلاسل الزمنية الموسمية'],u:[['proj','43% lower MAE than the benchmark','MAE أقل 43% من النموذج المرجعي']]},
- {id:'st',g:'m',n:['Statistics and regression','الإحصاء والانحدار'],d:['Correlation, multiple linear regression, diagnostics','الارتباط والانحدار الخطي المتعدد والتشخيص'],u:[['proj','Weather and holiday effects on traffic','أثر الطقس والإجازات على الحركة']]},
+ {id:'st',g:'m',n:['Statistics and regression','الإحصاء والانحدار'],d:['Correlation, multiple linear regression, diagnostics','الارتباط والانحدار الخطي المتعدد والتشخيص'],u:[['proj','Weather and holiday effects on traffic','أثر الطقس والإجازات على الحركة'],['energy','Regression model with R² = 0.96 and hypothesis tests','نموذج انحدار R² = 0.96 واختبارات فرضيات']]},
  {id:'sim',g:'m',n:['Simulation','المحاكاة'],d:['Network and scenario models','نماذج الشبكات والسيناريوهات'],u:[['proj','Jazan network: 1,775 nodes, 3,411 segments','شبكة جازان: 1,775 عقدة و3,411 مقطعًا']]},
+ {id:'kpi',g:'m',n:['KPI analysis','تحليل مؤشرات الأداء'],d:['Turning logs into indicators','تحويل السجلات إلى مؤشرات'],u:[['exp','Productivity, yield, availability and resource use per ton','الإنتاجية والمردود والجاهزية والاستهلاك لكل طن']]},
  {id:'bc',g:'m',n:['Business continuity','استمرارية الأعمال'],d:['Planning for disruption','التخطيط لمواجهة التعطّل'],u:[['cert:bc']]},
  {id:'sap',g:'s',n:['SAP','SAP'],d:['SAP ERP and SAP MII','SAP ERP وSAP MII'],u:[['exp','Dispatch and weighbridge data in SAP MII','بيانات الشحن والميزان في SAP MII'],['cert:sap']]},
+ {id:'mat',g:'s',n:['MATLAB','MATLAB'],d:['Modelling and statistics','النمذجة والإحصاء'],u:[['energy','Predictive regression, R² = 0.96','انحدار تنبؤي، R² = 0.96']]},
  {id:'excel',g:'s',n:['Excel','Excel'],d:['Data work and analysis','تجهيز البيانات وتحليلها'],u:[['cert:xl']]}
 ];
-const soft=[["Analytical problem solving","حل المشكلات بالتحليل"],["Cross-functional communication","التواصل بين الأقسام"],["Data-driven decision making","اتخاذ القرار بالبيانات"],["Project planning and prioritization","تخطيط المشاريع وترتيب الأولويات"],["Adaptability and process ownership","المرونة وتحمّل مسؤولية العمليات"]];
+const soft=[
+ {id:'w1',g:'w',n:['Analytical problem solving','حل المشكلات بالتحليل'],d:['Break a problem down until the cause shows','أفكك المشكلة لين يبان السبب'],u:[['exp','Downtime split into mechanical, electrical, quality and disruption','تقسيم التوقف إلى ميكانيكي وكهربائي وجودة وتعطّل']]},
+ {id:'w2',g:'w',n:['Cross-functional communication','التواصل بين الأقسام'],d:['Working with many teams in a short time','الشغل مع فرق كثيرة في وقت قصير'],u:[['line','6 operations in 8 weeks','6 أقسام في 8 أسابيع']]},
+ {id:'w3',g:'w',n:['Data-driven decisions','قرارات مبنية على البيانات'],d:['Trust a model only after it beats a benchmark','ما أعتمد النموذج إلا إذا تفوّق على المرجع'],u:[['proj','Validated against a seasonal-naive benchmark','تحقق مقابل نموذج مرجعي موسمي']]},
+ {id:'w4',g:'w',n:['Project planning','تخطيط المشاريع'],d:['From idea to a working platform','من الفكرة إلى منصة شغالة'],u:[['proj','Team of 3, delivered MASAR','فريق من 3، وسلّمنا منصة مسار']]},
+ {id:'w5',g:'w',n:['Adaptability and ownership','المرونة وتحمّل المسؤولية'],d:['A new area every rotation','مجال جديد في كل محطة'],u:[['line','From steelmaking to procurement','من صناعة الصلب إلى المشتريات']]}
+];
+skills.push(...soft);
 
 /* ---------- toast / copy ---------- */
 let tt;const toast=m=>{const t=$('toast');t.innerHTML=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1900)};
-document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('alezi.ibra@gmail.com');toast(T('Email copied','تم نسخ الإيميل'))}catch(e){toast('alezi.ibra@gmail.com')}}));
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const v=b.dataset.copy||'alezi.ibra@gmail.com',ph=v.startsWith('+');try{await navigator.clipboard.writeText(v);toast(ph?T('Phone copied','تم نسخ الرقم'):T('Email copied','تم نسخ الإيميل'))}catch(e){toast(v)}}));
 
 /* ---------- certificates ---------- */
-$('badges').innerHTML=certs.filter(c=>c.hero).map(c=>`<li><button class="badge" type="button" data-cert="${c.id}"><b><bdi>${c.s}</bdi></b><span>${T(c.iss[0]+' · '+c.y,c.iss[1]+' · '+c.y)}</span><em>${T('View','عرض')}</em></button></li>`).join('');
-$('certlist').innerHTML=certs.map(c=>`<button class="cert" type="button" data-cert="${c.id}"><time>${T(...c.d)}</time><span><b><bdi>${c.n}</bdi></b><small>${T(...c.iss)}</small></span><em>${T('Details','التفاصيل')}</em></button>`).join('');
-const dlg=$('dlg');
+$('badges').innerHTML=certs.filter(c=>c.hero).map(c=>`<li><button class="badge" type="button" data-cert="${c.id}"><b><bdi>${c.s}</bdi></b><span>${T(c.iss[0]+' · '+c.y,c.iss[1]+' ‏·‏ '+c.y)}</span><em>${T('View','عرض')}</em></button></li>`).join('');
+$('certlist').innerHTML=LC.map(c=>`<button class="cert" type="button" data-cert="${c.id}"><time>${T(...c.d)}</time><span><b><bdi>${c.n}</bdi></b><small>${T(...c.iss)}</small></span><em>${T('Details','التفاصيل')}</em></button>`).join('');
+const dlg=$('dlg');dlg.addEventListener('keydown',e=>{if(cidx<0)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const d=(e.key==='ArrowRight')!==(root.dir==='rtl')?1:-1;openCert(LC[(cidx+d+LC.length)%LC.length].id)}});
 const skName=id=>{const s=skills.find(k=>k.id===id);return s?T(...s.n):''};
-const openCert=id=>{const c=certs.find(x=>x.id===id);if(!c)return;
- $('dlgc').innerHTML=`<div class="top"><div><h4><bdi>${c.n}</bdi></h4><p class="meta">${T(c.iss[0]+' · '+c.d[0],c.iss[1]+' · '+c.d[1])}</p></div><button class="x" type="button" data-close aria-label="Close">×</button></div>
+let cidx=-1;
+const openCert=id=>{const c=certs.find(x=>x.id===id);if(!c)return;cidx=LC.indexOf(c);
+ $('dlgc').innerHTML=`<div class="top"><div><h4><bdi>${c.n}</bdi></h4><p class="meta">${T(c.iss[0]+' · '+c.d[0],c.iss[1]+' ‏·‏ '+c.d[1])}</p></div><button class="x" type="button" data-close aria-label="Close">×</button></div>
  ${c.img?`<div class="img"><img src="${c.img}" alt="${c.n}"></div>`:''}
- <dl><dt>${T('Issued by','الجهة')}</dt><dd>${T(...c.iss)}</dd><dt>${T('Issued','التاريخ')}</dt><dd>${T(...c.d)}</dd></dl>
+ <p style="margin-top:14px">${T(...c.w)}</p>
+ <dl><dt>${T('Issued by','الجهة')}</dt><dd>${T(...c.iss)}</dd><dt>${T('Issued','التاريخ')}</dt><dd>${T(...c.d)}</dd>${c.cid?`<dt>${T('Credential ID','رقم الشهادة')}</dt><dd dir="ltr" style="text-align:start">${c.cid}</dd>`:''}</dl>
  <div class="rel"><span>${T('Related skills','مهارات مرتبطة')}</span><div class="chips" style="margin-top:8px">${c.sk.map(s=>`<span>${skName(s)}</span>`).join('')}</div></div>
- <div class="acts"><a class="btn pri" href="https://www.linkedin.com/in/ibrahimalezi/details/certifications/" target="_blank" rel="noopener">${T('See it on LinkedIn ↗','شوفها في لينكدإن ↗')}</a><button class="btn" type="button" data-close>${T('Close','إغلاق')}</button></div>`;
- try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}};
-document.addEventListener('click',e=>{const c=e.target.closest('[data-cert]');if(c){e.preventDefault();openCert(c.dataset.cert);return}if(e.target.closest('[data-close]')||e.target===dlg){try{dlg.close()}catch(_){dlg.removeAttribute('open')}}});
+ <div class="acts">${c.url?`<a class="btn pri" href="${c.url}" target="_blank" rel="noopener">${T('Verify on Coursera ↗','تحقّق في Coursera ↗')}</a>`:''}${cidx>=0?`<span class="nv"><button class="btn" type="button" data-cn="-1" aria-label="Previous">${root.dir==='rtl'?'›':'‹'}</button><button class="btn" type="button" data-cn="1" aria-label="Next">${root.dir==='rtl'?'‹':'›'}</button></span>`:''}<button class="btn" type="button" data-close>${T('Close','إغلاق')}</button></div>`;
+ if(!dlg.open){try{dlg.showModal()}catch(e){dlg.setAttribute('open','')}}};
+document.addEventListener('click',e=>{const n=e.target.closest('[data-cn]');if(n&&cidx>=0){openCert(LC[(cidx+(+n.dataset.cn)+LC.length)%LC.length].id);return}const c=e.target.closest('[data-cert]');if(c){e.preventDefault();openCert(c.dataset.cert);return}if(e.target.closest('[data-close]')||e.target===dlg){try{dlg.close()}catch(_){dlg.removeAttribute('open')}}});
 
 /* ---------- DMAIC ---------- */
 $('dmaic').insertAdjacentHTML('beforeend',dm.map(([l,en,ar,de,da],i)=>`<button class="s" type="button" data-i="${i}"><b>${l}</b><h3>${T(en,ar)}</h3><p>${T(de,da)}</p></button>`).join(''));
@@ -624,8 +685,16 @@ tr.innerHTML=slides.map((s,i)=>`<figure class="slide" data-i="${i}"><div class="
 $('dots').innerHTML=slides.map(()=>'<i></i>').join('');
 const sl=[...tr.children],dots=[...$('dots').children];let ci=0;
 const sgo=(n,b)=>tr.scrollTo({left:(root.dir==='rtl'?-1:1)*n*tr.clientWidth,behavior:b||'smooth'});
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){ci=+e.target.dataset.i;dots.forEach((d,k)=>d.classList.toggle('on',k===ci));sl.forEach(s=>{const v=s.querySelector('video');if(v&&s!==e.target)v.pause()})}}),{root:tr,threshold:[.6]});
-sl.forEach(s=>cio.observe(s));dots[0].classList.add('on');
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.6){ci=+e.target.dataset.i;dots.forEach((d,k)=>d.classList.toggle('on',k===ci));if(typeof th!=='undefined')th.forEach((d,k)=>d.classList.toggle('on',k===ci));sl.forEach(s=>{const v=s.querySelector('video');if(v&&s!==e.target)v.pause()})}}),{root:tr,threshold:[.6]});
+$('thumbs').innerHTML=slides.map((s,i)=>`<button type="button" data-k="${i}" aria-label="Slide ${i+1}">${s.v?'<span class="v">▶</span>':`<img src="${s.i}" alt="" loading="lazy">`}</button>`).join('');
+const th=[...$('thumbs').children];
+sl.forEach(s=>cio.observe(s));dots[0].classList.add('on');th[0].classList.add('on');
+$('thumbs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b)sgo(+b.dataset.k)});
+const lb=$('lb'),lbi=lb.querySelector('img'),IM=slides.map((s,i)=>[s,i]).filter(x=>x[0].i);let li=0;
+const lbShow=n=>{li=(n+IM.length)%IM.length;lbi.src=IM[li][0].i;lb.querySelector('.c').innerHTML=T(...IM[li][0].c)};
+tr.addEventListener('click',e=>{const im=e.target.closest('img');if(!im)return;lbShow(IM.findIndex(x=>x[1]===+im.closest('.slide').dataset.i));lb.classList.add('on');lb.querySelector('.x').focus()});
+lb.addEventListener('click',e=>{if(e.target.closest('.p'))lbShow(li-1);else if(e.target.closest('.n'))lbShow(li+1);else if(e.target===lb||e.target.closest('.x'))lb.classList.remove('on')});
+addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')lb.classList.remove('on');if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const d=(e.key==='ArrowRight')!==(root.dir==='rtl')?1:-1;lbShow(li+d)}});
 const step=d=>sgo((ci+d+sl.length)%sl.length);
 $('prev').addEventListener('click',()=>step(-1));$('next').addEventListener('click',()=>step(1));
 $('car').addEventListener('keydown',e=>{const r=root.dir==='rtl'?-1:1;if(e.key==='ArrowLeft')step(-r);if(e.key==='ArrowRight')step(r)});
@@ -633,7 +702,7 @@ if(root.dir==='rtl'){$('prev').textContent='›';$('next').textContent='‹'}
 
 /* ---------- tabs ---------- */
 const tabs=[...document.querySelectorAll('#ptabs [role=tab]')];
-tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);$(x.getAttribute('aria-controls')).hidden=!on});if(t.id==='tb-res'){bars();countIn($('t-res'))}if(t.id==='tb-try')qdraw()}));
+tabs.forEach(t=>t.addEventListener('click',()=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);$(x.getAttribute('aria-controls')).hidden=!on});if(t.id==='tb-res'){bars();countIn($('t-res'))}if(t.id==='tb-try'){qdraw();drawNet()}}));
 $('ptabs').addEventListener('keydown',e=>{const i=tabs.indexOf(document.activeElement);if(i<0)return;let n=i;if(e.key==='ArrowRight')n=(i+(root.dir==='rtl'?-1:1)+4)%4;if(e.key==='ArrowLeft')n=(i+(root.dir==='rtl'?1:-1)+4)%4;if(n!==i){tabs[n].focus();tabs[n].click()}});
 const bars=()=>{$('errbars').innerHTML=[["Seasonal-naive benchmark","النموذج المرجعي",100,""],["SARIMA · MAE","SARIMA · MAE",57,"m"],["SARIMA · RMSE","SARIMA · RMSE",49,"m"]].map(([e,a,v,c])=>`<div class="row ${c}"><span>${T(e,a)}</span><div class="tr"><i style="width:0"></i></div><b>${v}${c?` <small>(−${100-v}%)</small>`:''}</b></div>`).join('');requestAnimationFrame(()=>requestAnimationFrame(()=>$('errbars').querySelectorAll('i').forEach((i,k)=>i.style.width=[100,57,49][k]+'%')))};
 
@@ -659,6 +728,77 @@ function qdraw(){const d=+$('qd').value,c=+$('qc').value,t=+$('qt').value;
 ['qd','qc','qt'].forEach(i=>$(i).addEventListener('input',qdraw));
 const qro=new ResizeObserver(()=>{if(!$('t-try').hidden)qdraw()});qro.observe($('qchart'));
 
+/* ---------- reroute toy ---------- */
+$('trySeg').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;[...$('trySeg').children].forEach(x=>x.classList.toggle('on',x===b));$('try-q').hidden=b.dataset.k!=='q';$('try-r').hidden=b.dataset.k!=='r';b.dataset.k==='q'?qdraw():drawNet()});
+const COLS=6,ROWS=4,NX=c=>50+c*84,NY=r=>50+r*66,nodes=[];for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++)nodes.push([NX(c),NY(r)]);
+const nid=(c,r)=>r*COLS+c,E=[];
+for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++){if(c<COLS-1)E.push([nid(c,r),nid(c+1,r),r===1||r===2?2.2:3.4]);if(r<ROWS-1)E.push([nid(c,r),nid(c,r+1),3])}
+const A0=nid(0,1),B0=nid(5,2),INC=E.findIndex(e=>e[0]===nid(2,1)&&e[1]===nid(3,1)),CLO=E.findIndex(e=>e[0]===nid(3,2)&&e[1]===nid(4,2));
+const ev={rain:false,inc:false,clo:false};
+const cost=k=>{if(ev.clo&&k===CLO)return Infinity;let w=E[k][2];if(ev.rain)w*=1.3;if(ev.inc&&k===INC)w*=4;return w};
+const route=()=>{const n=nodes.length,d=Array(n).fill(Infinity),pv=Array(n).fill(-1),pe=Array(n).fill(-1),done=Array(n).fill(false);d[A0]=0;
+ for(;;){let u=-1;for(let i=0;i<n;i++)if(!done[i]&&(u<0||d[i]<d[u]))u=i;if(u<0||d[u]===Infinity)break;done[u]=true;
+  E.forEach((e,k)=>{const w=cost(k);if(w===Infinity)return;const v=e[0]===u?e[1]:e[1]===u?e[0]:-1;if(v<0)return;if(d[u]+w<d[v]){d[v]=d[u]+w;pv[v]=u;pe[v]=k}})}
+ const path=[],es=[];for(let v=B0;v!==-1;v=pv[v]){path.unshift(v);if(pe[v]>=0)es.unshift(pe[v])}return{t:d[B0],path,es}};
+const base=route().t;let carP=0,curPath=null;
+function drawNet(){const r=route();curPath=r.path;const onE=new Set(r.es);
+ $('net').innerHTML=`<rect width="520" height="300" fill="${ev.rain?'#0f1d27':'#12171c'}"/>`+(ev.rain?Array.from({length:60},(_,i)=>`<line x1="${(i*53)%520}" y1="${(i*37)%300}" x2="${(i*53)%520-6}" y2="${(i*37)%300+14}" stroke="#8fd3ff" stroke-opacity=".35" stroke-width="1.5"/>`).join(''):'')+
+  E.map((e,k)=>{const a=nodes[e[0]],b=nodes[e[1]],cl=ev.clo&&k===CLO,ic=ev.inc&&k===INC,main=E[k][2]<3;
+   return `<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${cl?'#ff6b5a':ic?'#ff9a3c':onE.has(k)?'#ffd84a':main?'#56616b':'#39434d'}" stroke-width="${onE.has(k)?6:main?4:3}" stroke-linecap="round" ${cl?'stroke-dasharray="6 6"':''}/>`+(ic?`<text x="${(a[0]+b[0])/2}" y="${a[1]-10}" text-anchor="middle" font-size="15" fill="#ff9a3c" font-weight="800">!</text>`:'')+(cl?`<text x="${(a[0]+b[0])/2}" y="${a[1]-10}" text-anchor="middle" fill="#ff6b5a" font-size="14" font-weight="800">✕</text>`:'')}).join('')+
+  nodes.map(n=>`<circle cx="${n[0]}" cy="${n[1]}" r="4" fill="#9ba7b2"/>`).join('')+
+  [[A0,'A','#ffffff'],[B0,'B','#ffd84a']].map(x=>`<circle cx="${nodes[x[0]][0]}" cy="${nodes[x[0]][1]}" r="13" fill="${x[2]}"/><text x="${nodes[x[0]][0]}" y="${nodes[x[0]][1]+5}" text-anchor="middle" font-size="14" font-weight="800" fill="#101418">${x[1]}</text>`).join('')+
+  `<circle id="car" r="7" fill="#ff9a3c" stroke="#fff" stroke-width="2"/>`;
+ $('nT').textContent=fmt(r.t,1);const dd=(r.t/base-1)*100;$('nD').textContent=(dd>=0?'+':'−')+fmt(Math.abs(dd))+'%';$('nS').textContent=r.es.length;carP=0}
+$('netTog').addEventListener('click',e=>{const b=e.target.closest('[data-e]');if(!b)return;const k=b.dataset.e;ev[k]=!ev[k];b.setAttribute('aria-pressed',ev[k]);drawNet()});
+const RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const carLoop=()=>{const car=$('car');if(car&&curPath&&curPath.length>1&&!$('try-r').hidden&&!$('t-try').hidden){carP=(carP+0.012*(ev.rain?0.75:1))%(curPath.length-1);const i=Math.floor(carP),f=carP-i,a=nodes[curPath[i]],b=nodes[curPath[i+1]];car.setAttribute('cx',a[0]+(b[0]-a[0])*f);car.setAttribute('cy',a[1]+(b[1]-a[1])*f)}requestAnimationFrame(carLoop)};
+if(!RM)requestAnimationFrame(carLoop);
+drawNet();
+
+/* ---------- plant line ---------- */
+const ST=[
+ {t:['Steelmaking','صناعة الصلب'],p:['Where the billets that feed the rolling mill are made: electric arc furnace (EAF), ladle furnace (LF) and continuous casting (CCM).','هنا تنصنع البليتات اللي تغذي خط الدرفلة: الفرن الكهربائي (EAF) وفرن المغرفة (LF) والصب المستمر (CCM).'],b:[['Analysed production data for 11,400+ t of steel billets','حللت بيانات إنتاج أكثر من 11,400 طن بليت'],['Evaluated plant yield and availability','قيّمت مؤشرات المردود والجاهزية']]},
+ {t:['Rolling mill','الدرفلة'],p:['Billets are reheated and rolled into D10 and D14 rebar and WR11 wire rod.','البليت ينعاد تسخينه وينْدرفل إلى حديد تسليح D10 وD14 وسلك WR11.'],b:[['Walked the full flow: billet yard, reheating furnace (1150–1200 °C), roughing, intermediate and finishing stands, QTB quenching and tempering, then finishing and bundling','تتبعت الخط كامل: ساحة البليت، فرن إعادة التسخين (1150–1200 °م)، وحدات الدرفلة الأولية والمتوسطة والنهائية، التبريد والتطبيع QTB، ثم القص والتحزيم'],['Assessed the 72 s billet-to-bar cycle (5 s gap) and line-speed limits toward ~75 T/H','قيّمت دورة 72 ثانية من البليت للقضيب (فجوة 5 ث) وقيود سرعة الخط نحو ~75 طن/ساعة'],['Evaluated 2,140 min (~35.7 h) of downtime and delays by root cause','قيّمت 2,140 دقيقة (~35.7 ساعة) توقف وتأخير حسب السبب الجذري']],go:'#calc'},
+ {t:['QA/QC lab','مختبر الجودة'],p:['Every tested heat is checked for chemistry and mechanical properties.','كل صبّة مختبرة تنفحص كيميائيًا وميكانيكيًا.'],b:[['Optical Emission Spectrometry (OES) for chemistry','مطياف الانبعاث الضوئي (OES) للتحليل الكيميائي'],['Tensile and bend tests on 100% of tested heats','اختبارات الشد والثني على كل الصبّات المختبرة'],['Results checked against SASO ASTM A615','مطابقة النتائج مع SASO ASTM A615']]},
+ {t:['HSE','السلامة'],p:['Health, safety and environment across the whole plant.','الصحة والسلامة والبيئة في كامل المصنع.'],b:[['HSE risk management in heavy manufacturing','إدارة مخاطر السلامة في التصنيع الثقيل']]},
+ {t:['Supply chain','سلاسل الإمداد'],p:['Finished product is weighed, documented and dispatched.','المنتج النهائي ينوزن ويتوثّق وينشحن.'],b:[['Tracked warehouse and dispatch workflows in SAP MII','تابعت سير العمل في المستودع والشحن على SAP MII'],['Verified daily dispatch quantities and weighbridge tare/gross data','تحققت من كميات الشحن اليومية وبيانات الميزان (الفارغ/الإجمالي)'],['Checked delivery notes (DN)','راجعت إشعارات التسليم (DN)']]},
+ {t:['Procurement','المشتريات'],p:['Sourcing the materials and services the plant runs on.','توفير المواد والخدمات اللي يشتغل عليها المصنع.'],b:[['Last stop of the six-operation rotation, alongside supply chain','آخر محطة في جولة الأقسام الست، مع سلاسل الإمداد']]}
+];
+const ICON=[
+ `<path d="M-30 -10h60l-10 46h-40z" fill="#2b333b" stroke="#56616b" stroke-width="2"/><ellipse cx="0" cy="-10" rx="30" ry="7" fill="url(#molten)"/><path d="M-36 -20q8 -16 16 0M10 -24q8 -14 16 0" fill="none" stroke="#6b7884" stroke-width="2"/>`,
+ [-36,0,36].map(x=>`<g transform="translate(${x},0)"><rect x="-13" y="-34" width="26" height="70" rx="5" fill="#2b333b" stroke="#56616b" stroke-width="2"/><circle class="roll" cx="0" cy="-8" r="9" fill="#46505a" stroke="#8a97a3" stroke-width="2" stroke-dasharray="5 4"/><circle class="roll" cx="0" cy="14" r="9" fill="#46505a" stroke="#8a97a3" stroke-width="2" stroke-dasharray="5 4"/></g>`).join(''),
+ `<rect x="-34" y="6" width="68" height="30" rx="4" fill="#2b333b" stroke="#56616b" stroke-width="2"/><rect x="-24" y="-26" width="26" height="32" rx="4" fill="#34404a" stroke="#8a97a3" stroke-width="2"/><circle cx="-11" cy="-14" r="5" fill="#8fd3ff"/><path d="M10 -24h14v30M10 -24v30" stroke="#8a97a3" stroke-width="2" fill="none"/><path d="M17 -18v18" stroke="#ffd84a" stroke-width="3"/>`,
+ `<path d="M0 -30l26 9v15c0 18-11 30-26 36c-15-6-26-18-26-36v-15z" fill="#2b333b" stroke="#56616b" stroke-width="2"/><path d="M-10 2l7 7l14-15" stroke="#ffd84a" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,
+ `<rect x="-40" y="26" width="80" height="8" rx="2" fill="#56616b"/><rect x="-36" y="-4" width="44" height="26" rx="3" fill="#2b333b" stroke="#8a97a3" stroke-width="2"/><path d="M8 4h16l10 10v8H8z" fill="#34404a" stroke="#8a97a3" stroke-width="2"/><circle cx="-24" cy="24" r="5" fill="#101418" stroke="#8a97a3" stroke-width="2"/><circle cx="22" cy="24" r="5" fill="#101418" stroke="#8a97a3" stroke-width="2"/><path d="M-30 4h32M-30 12h24" stroke="#ffd84a" stroke-width="3"/>`,
+ `<rect x="-24" y="-28" width="48" height="62" rx="6" fill="#2b333b" stroke="#56616b" stroke-width="2"/><rect x="-10" y="-34" width="20" height="10" rx="3" fill="#56616b"/><path d="M-14 -10h28M-14 2h28M-14 14h18" stroke="#8a97a3" stroke-width="3" stroke-linecap="round"/>`
+];
+const msvg=$('millSvg'),SX0=ST.map((_,i)=>110+i*196),RY=150;
+msvg.innerHTML=`<defs><radialGradient id="molten"><stop offset="0" stop-color="#fff3c4"/><stop offset=".5" stop-color="#ffb347"/><stop offset="1" stop-color="#ff5a1a"/></radialGradient><linearGradient id="hotbar" x1="0" x2="1"><stop offset="0" stop-color="#ff5a1a"/><stop offset=".5" stop-color="#ffd27a"/><stop offset="1" stop-color="#ff7b22"/></linearGradient><pattern id="rollers" width="22" height="10" patternUnits="userSpaceOnUse"><circle cx="11" cy="5" r="4" fill="#39434d"/></pattern></defs>
+<rect x="20" y="${RY+38}" width="1160" height="10" fill="url(#rollers)"/><rect x="20" y="${RY+36}" width="1160" height="3" fill="#2b343d"/>
+${ST.map((s,i)=>`<g class="st" data-i="${i}" tabindex="0" role="button" aria-label="${s.t[0]}"><circle class="ring" cx="0" cy="6" r="62"/><g>${ICON[i]}</g><text text-anchor="middle" y="128" class="lb"></text><text text-anchor="middle" y="-66" style="font:800 13px Manrope,sans-serif;fill:#ffd84a">${i+1}</text></g>`).join('')}
+<g id="billet"><rect x="-26" y="${RY+22}" width="52" height="14" rx="3" fill="#6b7884"/><rect x="-26" y="${RY+22}" width="52" height="14" rx="3" fill="url(#hotbar)" id="bcore"/></g>`;
+const stG=[...msvg.querySelectorAll('.st')],billet=$('billet'),bcore=$('bcore');
+const rtl=()=>root.dir==='rtl';
+const setLabels=()=>{stG.forEach((g,i)=>{g.querySelector('.lb').textContent=ST[i].t[L()];g.setAttribute('transform',`translate(${rtl()?1200-SX0[i]:SX0[i]},${RY-58})`)});if(RM)billet.setAttribute('transform',`translate(${rtl()?1200-SX0[1]:SX0[1]},0)`)};
+setLabels();
+let pin=-1,playing=!RM,tour=null,bx=20,lastT=null;
+const showSt=i=>{const s=ST[i];$('minfo').innerHTML=`<div class="no">${String(i+1).padStart(2,'0')}</div><div><h3>${T(...s.t)}</h3><p>${T(...s.p)}</p><ul>${s.b.map(x=>`<li>${T(...x)}</li>`).join('')}</ul>${s.go?`<a class="go" href="${s.go}">${T('Try the line models →','جرّب نماذج الخط ←')}</a>`:''}</div>`};
+const pick=i=>{pin=i;stG.forEach((g,k)=>g.classList.toggle('pin',k===i));showSt(i)};
+const stopTour=()=>{if(tour){clearInterval(tour);tour=null}tourLbl()};
+stG.forEach((g,i)=>{g.addEventListener('click',()=>{stopTour();pick(i)});g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();stopTour();pick(i)}if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const d=(e.key==='ArrowRight')!==rtl()?1:-1,n=Math.max(0,Math.min(ST.length-1,pin+d));pick(n);stG[n].focus()}})});
+pick(1);
+const heatAt=x=>Math.min(1,Math.max(0,(x-SX0[1])/(SX0[2]-SX0[1])));
+const mstep=t=>{if(lastT==null)lastT=t;const dt=Math.min(50,t-lastT);lastT=t;
+ if(playing){bx+=dt*0.11;if(bx>1200)bx=-40;bcore.setAttribute('opacity',String(1-heatAt(bx)*0.8));billet.setAttribute('transform',`translate(${rtl()?1200-bx:bx},0)`);
+  stG.forEach((g,i)=>g.classList.toggle('hot',Math.abs(bx-SX0[i])<70));
+  msvg.querySelectorAll('.roll').forEach(r=>{r.style.transformOrigin='center';r.style.transformBox='fill-box';r.style.transform=`rotate(${t/4%360}deg)`})}
+ requestAnimationFrame(mstep)};
+if(!RM)requestAnimationFrame(mstep);
+const playLbl=()=>{$('millPlay').innerHTML=playing?T('Pause the line','أوقف الخط'):T('Run the line','شغّل الخط')};
+const tourLbl=()=>{$('millTour').innerHTML=tour?T('Stop the tour','أوقف الجولة'):T('Guided tour','جولة تلقائية')};
+$('millPlay').addEventListener('click',()=>{playing=RM?false:!playing;playLbl()});playLbl();
+$('millTour').addEventListener('click',()=>{if(tour){stopTour();return}let i=0;pick(0);tour=setInterval(()=>{i++;if(i>=ST.length){stopTour();return}pick(i)},3200);tourLbl()});tourLbl();
+
 /* ---------- experience ---------- */
 $('weeks').innerHTML='<i></i>'.repeat(8);
 $('rotg').innerHTML=rot.map(r=>`<span>${T(...r)}</span>`).join('');
@@ -669,25 +809,33 @@ $('xres').addEventListener('click',e=>{const b=e.target.closest('.xc');if(!b)ret
 const mp=[["Assessed cycle","الدورة اللي قيّمتها",72,5],["Close the gap","بدون فجوة",72,0],["Slower line","خط أبطأ",85,5]];
 $('mpre').innerHTML=mp.map((p,i)=>`<button type="button" data-m="${i}">${T(p[0],p[1])}</button>`).join('');
 $('mpre').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){const p=mp[+b.dataset.m];$('mc').value=p[2];$('mg').value=p[3];mdraw()}});
+let gin=false;
+$('gapm').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;gin=b.dataset.g==='in';[...$('gapm').children].forEach(x=>x.classList.toggle('on',x===b));mdraw()});
 function mdraw(){const c=+$('mc').value,g=+$('mg').value,m=+$('mm').value,a=+$('ma').value;
  $('mcv').textContent=c;$('mgv').textContent=g;$('mmv').textContent=fmt(m,2);$('mav').textContent=a;
  [...$('mpre').children].forEach((b,i)=>b.classList.toggle('on',mp[i][2]===c&&mp[i][3]===g));
- const bph=3600/(c+g),tph=bph*m*a/100,need=75*(c+g)/3600/(a/100);
+ const cyc=gin?Math.max(c,g+1):c+g,bph=3600/cyc,tph=bph*m*a/100,need=75*cyc/3600/(a/100);
  $('mo1').textContent=fmt(bph,1);$('mo2').textContent=fmt(tph,1);$('mo3').textContent=fmt(need,2)+(L()?' طن':' t');
  const sc=Math.max(tph,75)*1.15;$('mbar').style.width=(tph/sc*100)+'%';$('mtgt').style.insetInlineStart=(75/sc*100)+'%';
  const df=tph-75;$('mmsg').innerHTML=Math.abs(df)<.5?T('On target: 75 T/H.','على الهدف: 75 طن/ساعة.'):df>0?T(`${fmt(df,1)} T/H above the 75 T/H target.`,`أعلى من هدف 75 طن/ساعة بـ ${fmt(df,1)} طن/ساعة.`):T(`${fmt(-df,1)} T/H short of the 75 T/H target.`,`أقل من هدف 75 طن/ساعة بـ ${fmt(-df,1)} طن/ساعة.`)}
 ['mc','mg','mm','ma'].forEach(i=>$(i).addEventListener('input',mdraw));
 $('mm').value=(75*77/3600).toFixed(2);mdraw();
+$('labSeg').addEventListener('click',e=>{const b=e.target.closest('[data-lab]');if(!b)return;[...$('labSeg').children].forEach(x=>x.classList.toggle('on',x===b));$('lab-tp').hidden=b.dataset.lab!=='tp';$('lab-dt').hidden=b.dataset.lab!=='dt';ddraw()});
+function ddraw(){const r=+$('dr').value,p=+$('dp').value;$('drv').textContent=r;$('dpv').textContent=p;
+ const lost=2140/60*r,rec=lost*p/100,h=2140*p/100/60;$('do1').textContent=fmt(lost);$('do2').textContent=fmt(rec);$('dbar').style.width=p+'%';
+ $('dmsg').innerHTML=T(`Removing ${p}% of the downtime gives back about ${fmt(h,1)} h of rolling, roughly ${fmt(rec)} t.`,`لو قضينا على ${p}% من التوقف نسترجع تقريبًا ${fmt(h,1)} ساعة درفلة، يعني حوالي ${fmt(rec)} طن.`)}
+['dr','dp'].forEach(i=>$(i).addEventListener('input',ddraw));ddraw();
 
 /* ---------- skills ---------- */
-const useHTML=u=>{if(u[0].startsWith('cert:')){const c=certs.find(x=>x.id===u[0].slice(5));return `<a class="use" href="#certs" data-cert="${c.id}"><span><b><bdi>${c.s}</bdi></b><small>${T(c.iss[0]+' · '+c.y,c.iss[1]+' · '+c.y)}</small></span><em>${T('View','عرض')} →</em></a>`}
+const useHTML=u=>{if(u[0].startsWith('cert:')){const c=certs.find(x=>x.id===u[0].slice(5));return `<a class="use" href="#certs" data-cert="${c.id}"><span><b><bdi>${c.s}</bdi></b><small>${T(c.iss[0]+' · '+c.y,c.iss[1]+' ‏·‏ '+c.y)}</small></span><em>${T('View','عرض')} →</em></a>`}
  const w=U[u[0]];return `<a class="use" href="${w[0]}"><span><b>${T(w[1],w[2])}</b><small>${T(u[1],u[2])}</small></span><em>${T('View','عرض')} ${root.dir==='rtl'?'←':'→'}</em></a>`};
 const skBtn=s=>`<button class="sk" type="button" aria-pressed="false" data-sk="${s.id}">${T(...s.n)}<sup>${s.u.length}</sup></button>`;
 $('skm').innerHTML=skills.filter(s=>s.g==='m').map(skBtn).join('');$('sks').innerHTML=skills.filter(s=>s.g==='s').map(skBtn).join('');
-$('soft').innerHTML=soft.map(s=>`<span>${T(...s)}</span>`).join('');
+$('skw').innerHTML=soft.map(skBtn).join('');
 let cur='lss';
 const skShow=id=>{cur=id;const s=skills.find(k=>k.id===id);document.querySelectorAll('.sk').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sk===id));
  $('skp').innerHTML=`<h4>${T(...s.n)}</h4><p class="d">${T(...s.d)}</p>${s.u.map(useHTML).join('')}`};
+$('skp').addEventListener('click',e=>{const a=e.target.closest('a.use');if(!a)return;const h=a.getAttribute('href');if(h==='#line'&&typeof pick==='function'){stopTour()}if(h==='#calc')$('labSeg').querySelector('[data-lab=tp]').click()});
 document.querySelectorAll('.sk').forEach(b=>b.addEventListener('click',()=>{skShow(b.dataset.sk);if(innerWidth<=860){const r=$('skp').getBoundingClientRect();if(r.top>innerHeight-120||r.bottom<80)$('skp').scrollIntoView({behavior:'smooth',block:'center'})}}));skShow(cur);
 
 /* ---------- count-up ---------- */
@@ -696,13 +844,14 @@ const countEl=el=>{if(el.dataset.done)return;el.dataset.done=1;const n=+el.datas
  const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/D)),e=1-(1-k)**3,v=Math.round(a*e);el.innerHTML=(neg?'−':'')+fmt(v)+p+s+'';if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
 const countIn=sc=>sc.querySelectorAll('[data-n]').forEach(countEl);
 const cobs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countEl(e.target);cobs.unobserve(e.target)}}),{threshold:.6});
-document.querySelectorAll('.kline [data-n], .xc [data-n]').forEach(el=>cobs.observe(el));
+document.querySelectorAll('.kline [data-n], .xc [data-n], .hstats [data-n]').forEach(el=>cobs.observe(el));
 
 /* ---------- reveal, nav progress, active link ---------- */
 const robs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');robs.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -5% 0px'});
 document.querySelectorAll('.rv').forEach(el=>robs.observe(el));
 setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>{const r=el.getBoundingClientRect();if(r.top<innerHeight)el.classList.add('in')}),50);
-const prog=$('prog');const onS=()=>{const h=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${h>0?scrollY/h:0})`};addEventListener('scroll',onS,{passive:true});onS();
+const prog=$('prog');const onS=()=>{const h=document.documentElement.scrollHeight-innerHeight;prog.style.transform=`scaleX(${h>0?scrollY/h:0})`;$('top2').classList.toggle('on',scrollY>900)};
+$('top2').addEventListener('click',()=>scrollTo({top:0,behavior:RM?'auto':'smooth'}));addEventListener('scroll',onS,{passive:true});onS();
 const nl=[...document.querySelectorAll('#links a')];
 const sobs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)nl.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
 ['project','experience','skills','certs','contact'].forEach(i=>sobs.observe($(i)));
@@ -712,7 +861,7 @@ const wobs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){[...
 
 /* ---------- language ---------- */
 const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{localStorage.setItem('lang',l)}catch(e){}
- $('prev').textContent=l==='ar'?'›':'‹';$('next').textContent=l==='ar'?'‹':'›';dset(di);skShow(cur);mdraw();if(!$('t-try').hidden)qdraw();sgo(ci,'auto')};
+ $('prev').textContent=l==='ar'?'›':'‹';$('next').textContent=l==='ar'?'‹':'›';dset(di);skShow(cur);mdraw();ddraw();setLabels();if(pin>=0)showSt(pin);playLbl();tourLbl();if(!$('t-try').hidden){qdraw();drawNet()}sgo(ci,'auto');if(dlg.open&&cidx>=0)openCert(LC[cidx].id)};
 $('lang').addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
 }
 </script>
