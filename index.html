@@ -179,16 +179,18 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
 .xp-head h3{font-size:clamp(24px,3vw,30px);font-weight:800}
 .co{display:flex;align-items:center;gap:14px}.logo{width:56px;height:56px;flex:none;border-radius:12px;border:1px solid var(--ln);background:#fff;color:#56616b;display:grid;place-items:center;overflow:hidden}.logo img{width:100%;height:100%;object-fit:contain;padding:4px}
 .xp-head .meta{text-align:end;color:var(--sl);font-size:15px}.xp-head .meta b{color:var(--ink);display:block;font-size:17px}
-.steps{display:flex;gap:0;margin:28px 0 8px;padding-bottom:6px}
-.step{flex:1 0 120px;position:relative;padding-top:28px;padding-inline-end:12px;font-weight:700;font-size:15px}
-.step::before{content:"";position:absolute;top:8px;inset-inline:0;height:4px;background:var(--ln)}
-.step::after{content:"";position:absolute;top:0;inset-inline-start:0;width:20px;height:20px;border-radius:50%;background:var(--y);border:3px solid var(--bg);box-shadow:0 0 0 2px var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;margin:22px 0 8px;list-style:none;padding:0}
+.step{position:relative;padding:30px 10px 0 0;padding-inline:0 10px;font-weight:700;font-size:15px}
+.step::before{content:"";position:absolute;top:8px;inset-inline:0;height:3px;background:var(--ln)}
+.step:last-child::before{inset-inline-end:auto;width:18px}
+.step::after{content:"";position:absolute;top:2px;inset-inline-start:0;width:15px;height:15px;border-radius:50%;background:var(--y)}
+@media(max-width:700px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}.step{padding:0;padding-inline-start:24px}.step::before{display:none}.step::after{top:5px}}
 .steps-label{color:var(--sl);font-size:15px;margin-top:30px}
 .res{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
 .res article{background:var(--soft);border-radius:16px;padding:22px}
 .res strong{display:block;font-size:30px;font-weight:800;line-height:1.1;margin-bottom:10px}
 .res p{color:var(--sl);font-size:15.5px}
-.cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.cats span{font-size:13px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:3px 10px}
+.cats{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.cats>span{font-size:13px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:3px 10px}
 </style>
 <section class="band" id="experience">
   <div class="wrap">
@@ -275,7 +277,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
       <figcaption><span class="en">Rolling mill line I studied at Solb Steel, Jazan Industrial City</span><span class="ar">خط الدرفلة اللي درسته في صلب ستيل، مدينة جازان الصناعية</span></figcaption>
     </figure>
     <p class="steps-label"><span class="en">An intensive rotation across 6 integrated operations</span><span class="ar">تدريب مكثف متنقل بين 6 أقسام تشغيلية مترابطة</span></p>
-    <div class="steps scroll" id="steps"></div>
+    <div class="steps" id="steps"></div>
     <div class="res" id="res"></div>
   </div>
 </section>
