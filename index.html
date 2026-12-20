@@ -693,7 +693,7 @@ document.querySelectorAll('.sk').forEach(b=>b.addEventListener('click',()=>{skSh
 /* ---------- count-up ---------- */
 const countEl=el=>{if(el.dataset.done)return;el.dataset.done=1;const n=+el.dataset.n,s=el.dataset.s||'',p=el.dataset.p||'',neg=n<0,a=Math.abs(n);
  if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const t0=performance.now(),D=1100;
- const f=t=>{const k=Math.min(1,(t-t0)/D),e=1-(1-k)**3,v=Math.round(a*e);el.innerHTML=(neg?'−':'')+fmt(v)+p+s+'';if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+ const f=t=>{const k=Math.max(0,Math.min(1,(t-t0)/D)),e=1-(1-k)**3,v=Math.round(a*e);el.innerHTML=(neg?'−':'')+fmt(v)+p+s+'';if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
 const countIn=sc=>sc.querySelectorAll('[data-n]').forEach(countEl);
 const cobs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){countEl(e.target);cobs.unobserve(e.target)}}),{threshold:.6});
 document.querySelectorAll('.kline [data-n], .xc [data-n]').forEach(el=>cobs.observe(el));
