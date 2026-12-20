@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ibrahim Alezi portfolio</title>
-<meta name="claude:search" content="A bilingual English and Arabic personal portfolio website for an industrial engineer, with a language switch and a CV download. It shows certificates, a DMAIC approach strip, a CO-OP placement at a steel plant, a traffic forecasting graduation project, skills, certificates and contact details. Clean white page with an illustrated production line, large figures and a yellow highlight, like a CV or resume site.">
+<meta name="claude:search" content="A bilingual English and Arabic personal portfolio website with a dark hero and large round portrait for an industrial engineer, with a language switch and a CV download. It shows certificates, a DMAIC approach strip, a CO-OP placement at a steel plant, a traffic forecasting graduation project, skills, certificates and contact details. Clean white page with an illustrated production line, large figures and a yellow highlight, like a CV or resume site.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -28,10 +28,11 @@ p{margin:0}a{color:inherit}img{max-width:100%}
 <body>
 
 <style>
-nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--ln);padding-inline:max(5vw,16px)}
+nav{position:sticky;top:0;z-index:5;background:rgba(16,20,24,.94);backdrop-filter:blur(8px);border-bottom:1px solid #262d35;color:#eef1f4;padding-inline:max(5vw,16px)}
+nav #lang{border-color:#eef1f4}
 nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
 .brand{font-weight:800;font-size:18px;text-decoration:none;white-space:nowrap}.brand b{color:#e0a800}
-.links{display:flex;gap:4px;flex:1}.links a{flex:none;text-decoration:none;color:var(--sl);font-weight:600;padding:10px 10px;border-radius:8px}.links a:hover{color:var(--ink);background:var(--soft)}
+.links{display:flex;gap:4px;flex:1}.links a{flex:none;text-decoration:none;color:#9ba7b2;font-weight:600;padding:10px 10px;border-radius:8px}.links a:hover{color:#fff;background:#1a2027}
 #lang{min-height:44px;padding:0 16px;font-size:15px}
 @media(max-width:700px){nav .wrap{flex-wrap:wrap;gap:0 12px;padding-block:8px}.links{order:3;flex-basis:100%;margin-inline:-10px}.brand{flex:1}}
 </style>
@@ -50,33 +51,30 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
 </nav>
 
 <style>
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,56px);align-items:center}
-.who{display:flex;align-items:center;gap:16px;margin-bottom:22px}
-.av{width:104px;height:104px;border-radius:50%;flex:none;display:grid;place-items:center;background:var(--y);color:var(--dk);font-weight:800;font-size:30px;overflow:hidden}
-.av img{width:100%;height:100%;object-fit:cover}
-.role{font-weight:700;font-size:17px}.where{color:var(--sl);font-size:15px}
+.hero{background:var(--dk);color:#eef1f4;padding-bottom:clamp(32px,4vw,56px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(28px,5vw,72px);align-items:center}
+.eyebrow{color:var(--y);font-weight:700;font-size:16px;margin-bottom:12px}
+.hero .lead{color:#b4bec7}
+.hero .btn{border-color:#eef1f4}.hero .btn.pri{background:var(--y);color:var(--dk);border-color:var(--y)}
+.hero .contact-line{color:#9ba7b2}.hero .contact-line a:hover{color:#fff}
+.portrait{justify-self:center;width:min(100%,380px);aspect-ratio:1;border-radius:50%;padding:10px;background:conic-gradient(from 210deg,var(--y),#e0a800,#2b343d 55%,var(--y));}
+.portrait img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--dk)}
 .hero h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}
 .hero .lead{font-size:17px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
 .contact-line{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:20px;color:var(--sl);font-size:15px}.contact-line a{text-decoration:none}.contact-line a:hover{color:var(--ink);text-decoration:underline}
 .mill{background:#161b21;border-radius:20px;padding:10px;color:#eef1f4}
 .mill svg{display:block;width:100%;height:auto;direction:ltr}
-.badges{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}.badges li{border:1.5px solid var(--ln);border-radius:12px;padding:8px 14px;font-size:14px;color:var(--sl)}.badges b{display:block;color:var(--ink);font-size:15px}
+.badges{list-style:none;padding:0;margin:22px 0 0;display:flex;flex-wrap:wrap;gap:8px}.badges li{border:1.5px solid #2b343d;background:#161b21;border-radius:12px;padding:8px 14px;font-size:14px;color:#9ba7b2}.badges b{display:block;color:#fff;font-size:15px}
 @keyframes roll{0%{transform:translateX(0)}100%{transform:translateX(100px)}}
 .flow{animation:roll 4s linear infinite}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.portrait{order:-1;width:min(64vw,260px)}}
 </style>
 <header class="band hero" id="top">
   <div class="wrap">
     <div>
-      <div class="who">
-        <div class="av" id="av"><img src="photo.jpg" alt="Ibrahim Alezi" width="104" height="104"></div>
-        <div>
-          <div class="role"><span class="en">Industrial Engineer</span><span class="ar">مهندس صناعي</span></div>
-          <div class="where"><span class="en">Jazan University · Saudi Arabia</span><span class="ar">جامعة جازان · المملكة العربية السعودية</span></div>
-        </div>
-      </div>
-      <h1><span class="en">Ibrahim Alezi</span><span class="ar">إبراهيم العزي</span></h1>
+      <p class="eyebrow"><span class="en">Industrial Engineer · Process improvement</span><span class="ar">مهندس صناعي · تحسين العمليات</span></p>
+            <h1><span class="en">Ibrahim Alezi</span><span class="ar">إبراهيم العزي</span></h1>
       <p class="lead en">Industrial Engineering graduate from Jazan University. I work on process improvement, quality control (QA/QC), production planning, inventory and supply chain, and HSE risk management, using data analysis, Lean Six Sigma, SAP and Excel.</p>
       <p class="lead ar">خريج هندسة صناعية من جامعة جازان. أشتغل على تحسين العمليات، وضبط الجودة (QA/QC)، وتخطيط الإنتاج، والمخزون وسلاسل الإمداد، وإدارة مخاطر السلامة، باستخدام تحليل البيانات ولين سيكس سيجما وSAP وExcel.</p>
       <ul class="badges" id="badges"></ul>
@@ -93,83 +91,24 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
       </div>
     </div>
 
-    <figure class="mill" style="margin:0">
-      <svg viewBox="0 0 560 380" role="img" aria-label="Industrial engineering flow: planning, production, quality inspection, inventory and shipping on one conveyor line, with a data dashboard above">
-        <defs>
-          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7884"/><stop offset="1" stop-color="#3b454f"/></linearGradient>
-          <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#e0a800"/></linearGradient>
-          <clipPath id="belt"><rect x="20" y="230" width="452" height="80"/></clipPath>
-        </defs>
-        <rect width="560" height="380" rx="14" fill="#161b21"/>
-        <rect y="318" width="560" height="62" fill="#12161b"/><rect y="316" width="560" height="3" fill="#2b343d"/>
-        <!-- dashboard -->
-        <rect x="20" y="22" width="300" height="134" rx="12" fill="#222a32"/>
-        <text x="36" y="48" fill="#eef1f4" font-size="14" font-weight="700" class="en">Data analysis</text>
-        <text x="36" y="48" fill="#eef1f4" font-size="14" font-weight="700" class="ar">تحليل البيانات</text>
-        <g stroke="#323b45" stroke-width="1"><path d="M36 76h168M36 100h168M36 124h168"/></g>
-        <polyline points="36,128 62,118 88,122 114,100 140,104 166,82 196,70" fill="none" stroke="#ffd84a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
-        <circle cx="196" cy="70" r="5" fill="#ffd84a"/>
-        <g fill="#5b6a77"><rect x="228" y="104" width="14" height="36" rx="3"/><rect x="250" y="90" width="14" height="50" rx="3"/><rect x="272" y="112" width="14" height="28" rx="3"/></g>
-        <rect x="294" y="74" width="14" height="66" rx="3" fill="#8fd3ff"/>
-        <!-- tag -->
-        <rect x="340" y="22" width="200" height="90" rx="12" fill="#ffd84a"/>
-        <text x="356" y="58" fill="#101418" font-size="20" font-weight="800" class="en">Lean Six Sigma</text>
-        <text x="356" y="84" fill="#101418" font-size="14" font-weight="600" class="en">Green Belt certified</text>
-        <text x="524" y="58" fill="#101418" font-size="20" font-weight="800" text-anchor="end" class="ar">لين سيكس سيجما</text>
-        <text x="524" y="84" fill="#101418" font-size="14" font-weight="600" text-anchor="end" class="ar">حاصل على الحزام الأخضر</text>
-        <!-- conveyor -->
-        <rect x="20" y="292" width="452" height="12" rx="6" fill="#3b454f"/>
-        <g fill="#56616b"><circle cx="40" cy="310" r="6"/><circle cx="130" cy="310" r="6"/><circle cx="220" cy="310" r="6"/><circle cx="310" cy="310" r="6"/><circle cx="400" cy="310" r="6"/></g>
-        <g clip-path="url(#belt)"><g class="flow">
-          <rect x="-60" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="40" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="140" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="240" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="340" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="440" y="270" width="24" height="22" rx="3" fill="url(#box)"/>
-        </g></g>
-        <!-- planning board -->
-        <rect x="30" y="196" width="74" height="62" rx="6" fill="#2f3840"/>
-        <g fill="#4a5560"><rect x="38" y="206" width="16" height="10" rx="2"/><rect x="58" y="206" width="16" height="10" rx="2"/><rect x="78" y="206" width="16" height="10" rx="2"/><rect x="38" y="222" width="16" height="10" rx="2"/><rect x="78" y="222" width="16" height="10" rx="2"/><rect x="38" y="238" width="16" height="10" rx="2"/><rect x="58" y="238" width="16" height="10" rx="2"/></g>
-        <rect x="58" y="222" width="16" height="10" rx="2" fill="#8fd3ff"/>
-        <!-- machine -->
-        <rect x="140" y="214" width="94" height="72" rx="6" fill="url(#steel)"/>
-        <rect x="174" y="200" width="26" height="18" rx="3" fill="#7d8a96"/>
-        <rect x="150" y="226" width="34" height="20" rx="3" fill="#1c232a"/><circle cx="214" cy="236" r="8" fill="#ffd84a"/>
-        <!-- inspection arch -->
-        <path d="M268 292V226a34 34 0 0168 0v66" fill="none" stroke="#7d8a96" stroke-width="10"/>
-        <circle cx="302" cy="212" r="15" fill="#8fd3ff"/><path d="M295 212l5 5 9-10" fill="none" stroke="#101418" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
-        <!-- shelf -->
-        <g fill="#7d8a96"><rect x="372" y="196" width="6" height="96"/><rect x="452" y="196" width="6" height="96"/><rect x="372" y="226" width="86" height="5"/><rect x="372" y="258" width="86" height="5"/></g>
-        <g fill="url(#box)"><rect x="384" y="206" width="20" height="20" rx="2"/><rect x="408" y="210" width="16" height="16" rx="2"/><rect x="384" y="238" width="16" height="20" rx="2"/><rect x="404" y="240" width="20" height="18" rx="2"/><rect x="428" y="236" width="20" height="22" rx="2"/></g>
-        <!-- truck -->
-        <rect x="478" y="238" width="52" height="40" rx="4" fill="#eef1f4"/><path d="M530 252h14l10 12v14h-24z" fill="#8fd3ff"/>
-        <circle cx="494" cy="284" r="8" fill="#2b333b" stroke="#9ba7b2" stroke-width="3"/><circle cx="540" cy="284" r="8" fill="#2b333b" stroke="#9ba7b2" stroke-width="3"/>
-        <!-- labels -->
-        <g fill="#eef1f4" font-size="13" font-weight="700" text-anchor="middle">
-          <text x="67" y="186" class="en">Planning</text><text x="67" y="186" class="ar">التخطيط</text>
-          <text x="187" y="190" class="en">Production</text><text x="187" y="190" class="ar">الإنتاج</text>
-          <text x="302" y="186" class="en">Quality</text><text x="302" y="186" class="ar">الجودة</text>
-          <text x="415" y="186" class="en">Inventory</text><text x="415" y="186" class="ar">المخزون</text>
-          <text x="515" y="228" class="en">Supply chain</text><text x="515" y="228" class="ar">الإمداد</text>
-        </g>
-        <g fill="#9ba7b2" font-size="13" font-weight="600" text-anchor="middle">
-          <text x="280" y="350" class="en">Process improvement, from plan to delivery</text>
-          <text x="280" y="350" class="ar">تحسين العمليات، من التخطيط إلى التسليم</text>
-        </g>
-      </svg>
-    </figure>
+    <div class="portrait"><img src="photo.jpg" alt="Ibrahim Alezi" width="360" height="360"></div>
   </div>
 </header>
 
 <style>
-.dm h2{max-width:22ch}
-.dmr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:d}
-.dmr div{position:relative;padding-top:66px}
-.dmr div::before{content:"";position:absolute;top:24px;inset-inline:0;height:4px;background:var(--ln)}
-.dmr div:first-child::before{inset-inline-start:24px}.dmr div:last-child::before{inset-inline-end:calc(100% - 24px)}
-.dmr b{position:absolute;top:0;inset-inline-start:0;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--y);color:var(--dk);font-size:24px;font-weight:800}
-.dmr h3{font-size:18px;margin-bottom:6px}.dmr p{color:var(--sl);font-size:15px}
-@media(max-width:860px){.dmr{grid-template-columns:minmax(0,1fr);gap:0}.dmr div{padding:0 0 22px;padding-inline-start:72px;min-height:74px}.dmr div::before{top:52px;bottom:0;height:auto;width:4px;inset-inline-start:24px!important;inset-inline-end:auto!important}.dmr div:last-child::before{display:none}}
+.dm{background:#161b21;color:#eef1f4;padding-block:28px 34px;border-top:1px solid #262d35}
+.dm h2{font-size:15px;font-weight:600;color:#9ba7b2;line-height:1.4}
+.dmr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:18px;text-align:center}
+.dmr div{position:relative;padding-top:44px}
+.dmr div::before{content:"";position:absolute;top:17px;inset-inline:0;border-top:2px dashed #39434d}
+.dmr div:first-child::before{inset-inline-start:50%}.dmr div:last-child::before{inset-inline-end:50%}
+.dmr b{position:absolute;top:0;left:50%;transform:translateX(-50%);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--y);color:var(--dk);font-size:16px;font-weight:800}
+.dmr h3{font-size:16px;margin-bottom:2px}.dmr p{color:#9ba7b2;font-size:14px;line-height:1.4;padding-inline:6px}
+@media(max-width:560px){.dmr h3{font-size:14px}.dmr p{font-size:13px;padding-inline:2px}}
 </style>
 <section class="band dm" id="approach">
   <div class="wrap">
-    <h2><span class="en">How I work: the Lean Six Sigma DMAIC cycle</span><span class="ar">طريقتي في الشغل: منهجية DMAIC في لين سيكس سيجما</span></h2>
+    <h2><span class="en">How I work · Lean Six Sigma DMAIC</span><span class="ar">طريقتي في الشغل · منهجية DMAIC</span></h2>
     <div class="dmr" id="dmaic"></div>
   </div>
 </section>
@@ -341,6 +280,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
 
 <style>
 .sk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);margin-top:28px}
+.skmill{margin:32px 0 0}
 .sk h3{margin-bottom:14px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips span{background:var(--soft);border:1px solid var(--ln);border-radius:999px;padding:7px 14px;font-weight:600;font-size:15px}
 .chips.t span:nth-child(-n+3){background:var(--y);color:var(--dk);border-color:var(--y)}
@@ -353,6 +293,67 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
       <div><h3><span class="en">Technical</span><span class="ar">تقنية</span></h3><div class="chips t" id="tech"></div></div>
       <div><h3><span class="en">Soft skills</span><span class="ar">شخصية</span></h3><div class="chips" id="soft"></div></div>
     </div>
+    <figure class="mill skmill">
+      <svg viewBox="0 0 560 380" role="img" aria-label="Industrial engineering flow: planning, production, quality inspection, inventory and shipping on one conveyor line, with a data dashboard above">
+        <defs>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6b7884"/><stop offset="1" stop-color="#3b454f"/></linearGradient>
+          <linearGradient id="box" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84a"/><stop offset="1" stop-color="#e0a800"/></linearGradient>
+          <clipPath id="belt"><rect x="20" y="230" width="452" height="80"/></clipPath>
+        </defs>
+        <rect width="560" height="380" rx="14" fill="#161b21"/>
+        <rect y="318" width="560" height="62" fill="#12161b"/><rect y="316" width="560" height="3" fill="#2b343d"/>
+        <!-- dashboard -->
+        <rect x="20" y="22" width="300" height="134" rx="12" fill="#222a32"/>
+        <text x="36" y="48" fill="#eef1f4" font-size="14" font-weight="700" class="en">Data analysis</text>
+        <text x="36" y="48" fill="#eef1f4" font-size="14" font-weight="700" class="ar">تحليل البيانات</text>
+        <g stroke="#323b45" stroke-width="1"><path d="M36 76h168M36 100h168M36 124h168"/></g>
+        <polyline points="36,128 62,118 88,122 114,100 140,104 166,82 196,70" fill="none" stroke="#ffd84a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="196" cy="70" r="5" fill="#ffd84a"/>
+        <g fill="#5b6a77"><rect x="228" y="104" width="14" height="36" rx="3"/><rect x="250" y="90" width="14" height="50" rx="3"/><rect x="272" y="112" width="14" height="28" rx="3"/></g>
+        <rect x="294" y="74" width="14" height="66" rx="3" fill="#8fd3ff"/>
+        <!-- tag -->
+        <rect x="340" y="22" width="200" height="90" rx="12" fill="#ffd84a"/>
+        <text x="356" y="58" fill="#101418" font-size="20" font-weight="800" class="en">Lean Six Sigma</text>
+        <text x="356" y="84" fill="#101418" font-size="14" font-weight="600" class="en">Green Belt certified</text>
+        <text x="524" y="58" fill="#101418" font-size="20" font-weight="800" text-anchor="end" class="ar">لين سيكس سيجما</text>
+        <text x="524" y="84" fill="#101418" font-size="14" font-weight="600" text-anchor="end" class="ar">حاصل على الحزام الأخضر</text>
+        <!-- conveyor -->
+        <rect x="20" y="292" width="452" height="12" rx="6" fill="#3b454f"/>
+        <g fill="#56616b"><circle cx="40" cy="310" r="6"/><circle cx="130" cy="310" r="6"/><circle cx="220" cy="310" r="6"/><circle cx="310" cy="310" r="6"/><circle cx="400" cy="310" r="6"/></g>
+        <g clip-path="url(#belt)"><g class="flow">
+          <rect x="-60" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="40" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="140" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="240" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="340" y="270" width="24" height="22" rx="3" fill="url(#box)"/><rect x="440" y="270" width="24" height="22" rx="3" fill="url(#box)"/>
+        </g></g>
+        <!-- planning board -->
+        <rect x="30" y="196" width="74" height="62" rx="6" fill="#2f3840"/>
+        <g fill="#4a5560"><rect x="38" y="206" width="16" height="10" rx="2"/><rect x="58" y="206" width="16" height="10" rx="2"/><rect x="78" y="206" width="16" height="10" rx="2"/><rect x="38" y="222" width="16" height="10" rx="2"/><rect x="78" y="222" width="16" height="10" rx="2"/><rect x="38" y="238" width="16" height="10" rx="2"/><rect x="58" y="238" width="16" height="10" rx="2"/></g>
+        <rect x="58" y="222" width="16" height="10" rx="2" fill="#8fd3ff"/>
+        <!-- machine -->
+        <rect x="140" y="214" width="94" height="72" rx="6" fill="url(#steel)"/>
+        <rect x="174" y="200" width="26" height="18" rx="3" fill="#7d8a96"/>
+        <rect x="150" y="226" width="34" height="20" rx="3" fill="#1c232a"/><circle cx="214" cy="236" r="8" fill="#ffd84a"/>
+        <!-- inspection arch -->
+        <path d="M268 292V226a34 34 0 0168 0v66" fill="none" stroke="#7d8a96" stroke-width="10"/>
+        <circle cx="302" cy="212" r="15" fill="#8fd3ff"/><path d="M295 212l5 5 9-10" fill="none" stroke="#101418" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- shelf -->
+        <g fill="#7d8a96"><rect x="372" y="196" width="6" height="96"/><rect x="452" y="196" width="6" height="96"/><rect x="372" y="226" width="86" height="5"/><rect x="372" y="258" width="86" height="5"/></g>
+        <g fill="url(#box)"><rect x="384" y="206" width="20" height="20" rx="2"/><rect x="408" y="210" width="16" height="16" rx="2"/><rect x="384" y="238" width="16" height="20" rx="2"/><rect x="404" y="240" width="20" height="18" rx="2"/><rect x="428" y="236" width="20" height="22" rx="2"/></g>
+        <!-- truck -->
+        <rect x="478" y="238" width="52" height="40" rx="4" fill="#eef1f4"/><path d="M530 252h14l10 12v14h-24z" fill="#8fd3ff"/>
+        <circle cx="494" cy="284" r="8" fill="#2b333b" stroke="#9ba7b2" stroke-width="3"/><circle cx="540" cy="284" r="8" fill="#2b333b" stroke="#9ba7b2" stroke-width="3"/>
+        <!-- labels -->
+        <g fill="#eef1f4" font-size="13" font-weight="700" text-anchor="middle">
+          <text x="67" y="186" class="en">Planning</text><text x="67" y="186" class="ar">التخطيط</text>
+          <text x="187" y="190" class="en">Production</text><text x="187" y="190" class="ar">الإنتاج</text>
+          <text x="302" y="186" class="en">Quality</text><text x="302" y="186" class="ar">الجودة</text>
+          <text x="415" y="186" class="en">Inventory</text><text x="415" y="186" class="ar">المخزون</text>
+          <text x="515" y="228" class="en">Supply chain</text><text x="515" y="228" class="ar">الإمداد</text>
+        </g>
+        <g fill="#9ba7b2" font-size="13" font-weight="600" text-anchor="middle">
+          <text x="280" y="350" class="en">Process improvement, from plan to delivery</text>
+          <text x="280" y="350" class="ar">تحسين العمليات، من التخطيط إلى التسليم</text>
+        </g>
+      </svg>
+    </figure>
   </div>
 </section>
 
@@ -416,11 +417,11 @@ footer{padding:24px max(5vw,16px);color:var(--sl);font-size:14px}
 <script>
 {
 const T=(en,ar)=>`<span class="en">${en}</span><span class="ar">${ar}</span>`;
-const dm=[["D","Define","التعريف","Frame the problem, the goal and the KPI that shows success.","تحديد المشكلة والهدف والمؤشر اللي يقيس النجاح."],
- ["M","Measure","القياس","Collect the data and set a baseline of how the process runs today.","جمع البيانات وتحديد خط الأساس لأداء العملية الحالي."],
- ["A","Analyze","التحليل","Find the root causes with data, using Pareto, process maps and statistics.","الوصول للأسباب الجذرية بالبيانات: باريتو وخرائط العمليات والإحصاء."],
- ["I","Improve","التحسين","Test changes and measure their effect before rolling them out.","تجربة الحلول وقياس أثرها قبل تعميمها."],
- ["C","Control","التحكم","Keep the gain with standards, inspections and KPI tracking.","تثبيت التحسين بالمعايير والفحوصات ومتابعة المؤشرات."]];
+const dm=[["D","Define","التعريف","Problem, goal, KPI","المشكلة والهدف والمؤشر"],
+ ["M","Measure","القياس","Data and baseline","البيانات وخط الأساس"],
+ ["A","Analyze","التحليل","Root causes","الأسباب الجذرية"],
+ ["I","Improve","التحسين","Test the fix","تجربة الحل"],
+ ["C","Control","التحكم","Keep the gain","تثبيت النتيجة"]];
 document.getElementById('dmaic').innerHTML=dm.map(([l,en,ar,de,da])=>`<div><b>${l}</b><h3>${T(en,ar)}</h3><p>${T(de,da)}</p></div>`).join('');
 const bd=[["Six Sigma Green Belt","Kennesaw State University · 2026","جامعة كينيسو الحكومية · 2026"],["SAP Professional Fundamentals","SAP · Coursera · 2026","SAP · Coursera · 2026"],["Microsoft Excel Professional","Microsoft · 2026","Microsoft · 2026"]];
 document.getElementById('badges').innerHTML=bd.map(([n,e,a])=>`<li><b dir="ltr">${n}</b>${T(e,a)}</li>`).join('');
