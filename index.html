@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ibrahim Alezi portfolio</title>
-<meta name="claude:search" content="A bilingual English and Arabic personal portfolio website for an industrial engineer, with a language switch. It shows a CO-OP placement at a steel plant, a traffic forecasting graduation project, skills, certificates and contact details. Clean white page with an illustrated rolling mill, large figures and a yellow highlight, like a CV or resume site.">
+<meta name="claude:search" content="A bilingual English and Arabic personal portfolio website for an industrial engineer, with a language switch and a CV download. It shows a DMAIC approach strip, a CO-OP placement at a steel plant, a traffic forecasting graduation project, skills, certificates and contact details. Clean white page with an illustrated rolling mill, large figures and a yellow highlight, like a CV or resume site.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -82,7 +82,8 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
       <p class="lead en">Industrial Engineering graduate with hands-on experience in heavy steel manufacturing operations. Skilled in process improvement, quality control (QA/QC), HSE risk management and inventory tracking, with practical exposure to SAP ERP and automated production systems. Certified Lean Six Sigma Green Belt, proficient in SAP and Excel.</p>
       <p class="lead ar">خريج هندسة صناعية بخبرة عملية في تشغيل مصانع الحديد الثقيلة. أعمل على تحسين العمليات، وضبط الجودة (QA/QC)، وإدارة مخاطر السلامة والصحة والبيئة، وتتبّع المخزون، مع خبرة تطبيقية في SAP ERP وأنظمة الإنتاج الآلية. حاصل على الحزام الأخضر في لين سيكس سيجما، ومتمكن من SAP وExcel.</p>
       <div class="acts">
-        <a class="btn pri" href="https://www.linkedin.com/in/ibrahimalezi" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn pri" href="assets/Ibrahim_Alezi_CV.pdf" download="Ibrahim_Alezi_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span class="en">Download CV</span><span class="ar">تحميل السيرة الذاتية</span></a>
+        <a class="btn" href="https://www.linkedin.com/in/ibrahimalezi" target="_blank" rel="noopener">LinkedIn</a>
         <button class="btn" type="button" id="copy1" data-copy><span class="en">Copy email</span><span class="ar">نسخ الإيميل</span></button>
         <a class="btn" href="#project"><span class="en">See MASAR</span><span class="ar">شاهد مسار</span></a>
       </div>
@@ -176,6 +177,23 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
     <div class="fig"><strong dir="ltr">2,140 min</strong><span class="en">downtime and delays categorised by root cause</span><span class="ar">توقفات وتأخيرات صنّفتها حسب السبب الجذري</span></div>
     <div class="fig"><strong dir="ltr">−43%</strong><span class="en">forecast error (MAE) in my graduation project</span><span class="ar">خطأ التنبؤ (MAE) في مشروع التخرج</span></div>
     <div class="fig"><strong dir="ltr">1,775</strong><span class="en">road nodes simulated in the MASAR platform</span><span class="ar">عقدة طرق في محاكاة منصة مسار</span></div>
+  </div>
+</section>
+
+<style>
+.dm h2{max-width:22ch}
+.dmr{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:30px;counter-reset:d}
+.dmr div{position:relative;padding-top:66px}
+.dmr div::before{content:"";position:absolute;top:24px;inset-inline:0;height:4px;background:var(--ln)}
+.dmr div:first-child::before{inset-inline-start:24px}.dmr div:last-child::before{inset-inline-end:calc(100% - 24px)}
+.dmr b{position:absolute;top:0;inset-inline-start:0;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--y);color:var(--dk);font-size:24px;font-weight:800}
+.dmr h3{font-size:18px;margin-bottom:6px}.dmr p{color:var(--sl);font-size:15px}
+@media(max-width:860px){.dmr{grid-template-columns:minmax(0,1fr);gap:0}.dmr div{padding:0 0 22px;padding-inline-start:72px;min-height:74px}.dmr div::before{top:52px;bottom:0;height:auto;width:4px;inset-inline-start:24px!important;inset-inline-end:auto!important}.dmr div:last-child::before{display:none}}
+</style>
+<section class="band dm" id="approach">
+  <div class="wrap">
+    <h2><span class="en">How I work: DMAIC, shown on my Solb Steel placement</span><span class="ar">طريقتي في الشغل: DMAIC، من تدريبي في صلب ستيل</span></h2>
+    <div class="dmr" id="dmaic"></div>
   </div>
 </section>
 
@@ -332,6 +350,7 @@ footer{padding:24px max(5vw,16px);color:var(--sl);font-size:14px}
       <div class="contact-line"><span dir="ltr">+966 53 549 9201</span><span>linkedin.com/in/ibrahimalezi</span></div>
     </div>
     <div class="acts">
+      <a class="btn" href="assets/Ibrahim_Alezi_CV.pdf" download="Ibrahim_Alezi_CV.pdf"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg><span class="en">Download CV</span><span class="ar">تحميل السيرة الذاتية</span></a>
       <button class="btn pri" type="button" id="copy2" data-copy><span class="en">Copy email</span><span class="ar">نسخ الإيميل</span></button>
       <a class="btn" href="https://www.linkedin.com/in/ibrahimalezi" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://wa.me/966535499201" target="_blank" rel="noopener">WhatsApp</a>
@@ -343,6 +362,12 @@ footer{padding:24px max(5vw,16px);color:var(--sl);font-size:14px}
 <script>
 {
 const T=(en,ar)=>`<span class="en">${en}</span><span class="ar">${ar}</span>`;
+const dm=[["D","Define","التعريف","Set the goal: rolling mill throughput toward ~75 T/H and less downtime.","تحديد الهدف: رفع إنتاجية خط الدرفلة نحو ~75 طن/ساعة وتقليل التوقفات."],
+ ["M","Measure","القياس","Production data for 11,400+ t of billets and 2,140 min of downtime and delays.","بيانات إنتاج أكثر من 11,400 طن من البليت، و2,140 دقيقة من التوقفات والتأخيرات."],
+ ["A","Analyze","التحليل","Root causes split into mechanical, electrical, quality and disruption; 72 s cycle and line-speed limits assessed.","تصنيف الأسباب الجذرية: ميكانيكي، كهربائي، جودة، تعطّل، مع تقييم زمن الدورة 72 ثانية وقيود سرعة الخط."],
+ ["I","Improve","التحسين","Downtime reduction opportunities identified from the root-cause breakdown.","تحديد فرص تقليل التوقف بناءً على تصنيف الأسباب الجذرية."],
+ ["C","Control","التحكم","Every tested heat checked with OES and tensile/bend tests against SASO ASTM A615.","فحص كل صبّة مختبرة بمطياف OES واختبارات الشد والثني وفق SASO ASTM A615."]];
+document.getElementById('dmaic').innerHTML=dm.map(([l,en,ar,de,da])=>`<div><b>${l}</b><h3>${T(en,ar)}</h3><p>${T(de,da)}</p></div>`).join('');
 const steps=[["Steelmaking","صناعة الصلب"],["Rolling Mill","الدرفلة"],["QA/QC","ضبط الجودة"],["HSE","السلامة والصحة والبيئة"],["Supply Chain","سلاسل الإمداد"],["Procurement","المشتريات"]];
 document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step">${T(...s)}</div>`).join('');
 const res=[
